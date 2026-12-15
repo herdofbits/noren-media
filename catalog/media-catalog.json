@@ -456,7 +456,7 @@
   "date": "2026-02-13",
   "location": "Rusutsu, off-piste powder run",
   "orientation": "portrait",
-  "description": "POV powder run on skis, flat light, snow-laden trees. Skis and legs visible at 7s, 10s, 13s. Last quarter is clean untracked powder with no gear in frame.",
+  "description": "POV powder run on skis, flat light, snow-laden trees. Skis and legs visible at 7s, 10s, 13s. Last quarter is untracked powder with only minor gear at the frame edges.",
   "tags": [
    "rusutsu",
    "powder",
@@ -472,7 +472,7 @@
    {
     "start": 15.6,
     "end": 20.5,
-    "note": "untracked powder, no gear in frame (Phil's pick)",
+    "note": "untracked powder, mostly clean; pole grip at left and boot at bottom edge near 16-17s (Phil's pick)",
     "quality": "best"
    },
    {
@@ -1031,7 +1031,7 @@
   "moments": [],
   "flags": [
    "derived edit, move to a Finished folder",
-   "end card dates need checking against current trip"
+   "end card names SnoSearch x Noren & Lantern, outdated after the Dec 15 rebrand to Noren Japan Travel; dates also need checking"
   ],
   "used_in": [],
   "people": "friends of the filmer"

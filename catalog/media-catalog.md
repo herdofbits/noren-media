@@ -100,8 +100,8 @@ Source of truth for what footage and photos exist. Built 2026-12-15 from the Nor
 
 ### PXL_20260213_010528031.mp4
 - 2026-02-13 | Rusutsu, off-piste powder run | 20.5s | 3840x2160 | portrait | HLG
-- POV powder run on skis, flat light, snow-laden trees. Skis and legs visible at 7s, 10s, 13s. Last quarter is clean untracked powder with no gear in frame.
-- Usable: 15.6-20.5s (best) untracked powder, no gear in frame (Phil's pick); 12.8-14.2s (best) legs and ski tips in powder, strongest 'you are here' shot; 0.0-6.0s (poor) very flat, snow fills the frame, whiteout risk
+- POV powder run on skis, flat light, snow-laden trees. Skis and legs visible at 7s, 10s, 13s. Last quarter is untracked powder with only minor gear at the frame edges.
+- Usable: 15.6-20.5s (best) untracked powder, mostly clean; pole grip at left and boot at bottom edge near 16-17s (Phil's pick); 12.8-14.2s (best) legs and ski tips in powder, strongest 'you are here' shot; 0.0-6.0s (poor) very flat, snow fills the frame, whiteout risk
 - Flags: HLG, tone-map; low contrast, push contrast about +18% in grade; duplicate: identical copy also in chat uploads; hero.mp4 is a 720p copy of this
 - Used in: pov-epic (from 15.6s); hero.mp4; Don't go to Niseko test cut (No planning required)
 - Tags: rusutsu, powder, pov, skiing, untracked, deep snow, trees, hokkaido, flat light
@@ -191,7 +191,7 @@ Source of truth for what footage and photos exist. Built 2026-12-15 from the Nor
 ### test-myth-720.mp4
 - 2026-12 | finished Reel test cut | 14.9s | 720x1280 | portrait | SDR
 - Test edit, not source footage: 'Don't go to Niseko. Go to Rusutsu like a local.' then food, powder, 'We do the work. You enjoy.' and an end card for SnoSearch x Noren & Lantern, January 16 to 24.
-- Flags: derived edit, move to a Finished folder; end card dates need checking against current trip
+- Flags: derived edit, move to a Finished folder; end card names SnoSearch x Noren & Lantern, outdated after the Dec 15 rebrand to Noren Japan Travel; dates also need checking
 - Tags: reel, edit, niseko, rusutsu, end card, snosearch, finished cut
 - Drive: Noren & Lantern inbox / Rusutsu Inbox | id 1-X0psI1w6a8_HS_HGeguw_0lyMcWv6kq
 
