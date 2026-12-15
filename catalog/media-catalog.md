@@ -12,7 +12,8 @@ Source of truth for what footage and photos exist. Built 2026-12-15 from the Nor
 - `PXL_20260213_010528031.mp4` and `PXL_20260216_005302635.mp4` also exist as identical copies in chat uploads (not in Drive).
 - `test-myth-720.mp4` is a finished test edit, not source. Move to a Finished folder.
 - `PXL_20261130_033107557`, `033108510`, `033109426` are a three-frame burst of the same view. Keep one.
-- Every `.RAW-01.jpg` or `.COVER.jpg` has a `.RAW-02.ORIGINAL.dng` twin in Drive that was not downloaded or catalogued (16 files). They are the same shots, not separate content.
+- Eight `.dng` RAW files sit in Drive next to their `.jpg` versions and were not downloaded or catalogued (five in the main inbox, three in Rusutsu Inbox, one of them `PXL_20260214_013933622.TS-000-02.ORIGINAL.dng` with no jpg twin). They are the same shots, not separate content.
+- Not catalogued: two PDFs in the main inbox (`Epic Pass Japan Hack - Noren and Lantern.pdf`, `Japan-vs-Colorado.pdf`), which are documents, not footage.
 
 ## Videos
 
