@@ -84,9 +84,9 @@ Source of truth for what footage and photos exist. Built 2026-12-15 from the Nor
 
 ### PXL_20260212_080121111.mp4
 - 2026-02-12 | Rusutsu, roadside snow wall | 16.7s | 3840x2160 | portrait | SDR
-- Phil walking up to a head-high snow wall, snow angels in it, walks back to camera at 14s. Overcast, flat light.
+- Man in a dark green jacket (appears to be Phil) walking up to a head-high snow wall, snow angels in it, walks back to camera at 14s. Overcast, flat light.
 - Usable: 0.0-5.0s (good) walks to wall, turns, faces camera; 5.5-7.0s (best) snow angel in the wall (readable); 11.0-13.5s (good) second angel and jump out; 14.0-16.0s (good) walks to camera, close, laughing
-- Flags: sRGB 4K, flat grey sky; face: Phil
+- Flags: sRGB 4K, flat grey sky; face: appears to be Phil
 - Tags: rusutsu, snow wall, snow angel, phil, walking, deep snow, hokkaido, overcast, fun
 - Drive: Noren & Lantern inbox / Rusutsu Inbox | id 11UWxuleHQVB6Z9INy1soYHNNbzfAP-_0
 
