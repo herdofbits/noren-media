@@ -1,0 +1,1451 @@
+[
+ {
+  "file": "PXL_20261130_030910612.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1P0wZ_PuvTRzLsCDi44CXsvk-kdq9vZG1",
+  "size_mb": 30.3,
+  "sha1": "90f6fbf11e264e4352384974b07443732c889428",
+  "type": "video",
+  "duration_s": 5.4,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama plain, Japan Alps in view",
+  "orientation": "landscape",
+  "description": "Train window pan of snow-capped Alps over harvested rice fields and village, concrete wall at bottom edge.",
+  "tags": [
+   "shinkansen",
+   "train",
+   "alps",
+   "snow peaks",
+   "rice fields",
+   "window",
+   "blue sky",
+   "autumn"
+  ],
+  "moments": [
+   {
+    "start": 0.5,
+    "end": 2.5,
+    "note": "clearest peak line, sharpest at 1s",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "Japanese business sign readable 3-5s"
+  ],
+  "used_in": [
+   "alps-epic (likely, this is the 5.4s range clip)"
+  ],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20261130_031707690.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1oBZCKzs9L72rIlV3y6mHqnl5THB6t_BZ",
+  "size_mb": 22.7,
+  "sha1": "544d9f3c92aa7709ae3f24fd17563f518b2c253b",
+  "type": "video",
+  "duration_s": 4.0,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama",
+  "orientation": "landscape",
+  "description": "Hand holds a red JAPAN souvenir shot glass (torii and fox print) at the window, then rack to the Alps over a concrete wall.",
+  "tags": [
+   "shinkansen",
+   "train",
+   "souvenir",
+   "shot glass",
+   "alps",
+   "window",
+   "hand"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 1.0,
+    "note": "glass in hand, strong red and yellow colour",
+    "quality": "good"
+   },
+   {
+    "start": 1.5,
+    "end": 3.9,
+    "note": "alps skyline, track marker pole reads 300 at 2s",
+    "quality": "ok"
+   }
+  ],
+  "flags": [
+   "pole in frame at 2s",
+   "reflections on glass"
+  ],
+  "used_in": [],
+  "people": "hand only"
+ },
+ {
+  "file": "PXL_20261130_032534357.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1NzkynmXa-x9xs33JFdLCTeGw78iIZ5Yt",
+  "size_mb": 35.6,
+  "sha1": "16689575722d13020acc7b697b53a5073c6d0755",
+  "type": "video",
+  "duration_s": 6.4,
+  "resolution": "3840x2160",
+  "fps": 29.9,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama",
+  "orientation": "landscape",
+  "description": "Super Dry can on the window ledge at left, Alps panorama over rooftops, glass reflections.",
+  "tags": [
+   "shinkansen",
+   "beer",
+   "asahi super dry",
+   "can",
+   "alps",
+   "rooftops",
+   "window"
+  ],
+  "moments": [
+   {
+    "start": 2.0,
+    "end": 5.5,
+    "note": "alps over rooftops, can leaves frame",
+    "quality": "ok"
+   }
+  ],
+  "flags": [
+   "Asahi Super Dry branding on can 0-1s",
+   "reflection of plastic sheeting on window 1-4s"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20261130_032554054.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1DPD_GYvSoQzxNiS9MvGBWwk56QTITbrc",
+  "size_mb": 38.4,
+  "sha1": "56b418a0a4e53920fa8d558746ed511e14b7090f",
+  "type": "video",
+  "duration_s": 6.8,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama",
+  "orientation": "landscape",
+  "description": "Clean Alps range above Toyama rooftops with the jagged centre peak sharp at 3s. Best of the train clips.",
+  "tags": [
+   "shinkansen",
+   "train",
+   "alps",
+   "snow peaks",
+   "rooftops",
+   "tateyama",
+   "window",
+   "blue sky"
+  ],
+  "moments": [
+   {
+    "start": 2.0,
+    "end": 4.8,
+    "note": "jagged centre peak, no obstruction (best)",
+    "quality": "best"
+   },
+   {
+    "start": 0.0,
+    "end": 1.0,
+    "note": "wide range, pole hits at 1s",
+    "quality": "ok"
+   }
+  ],
+  "flags": [
+   "pole crosses frame at 1s and 6s",
+   "yellow shop sign 5-6s"
+  ],
+  "used_in": [
+   "alps-epic (opener, likely, 6.8s)",
+   "pov-epic (opener, hpan from 0.4s, likely)"
+  ],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20261130_033502573.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1FzJ38xPbmF88RwQlseDzkphLfnNfVEph",
+  "size_mb": 32.4,
+  "sha1": "a1d19dbe8d709a72caebf7bce5e2c33d8a8cc446",
+  "type": "video",
+  "duration_s": 5.8,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama",
+  "orientation": "landscape",
+  "description": "Super Dry can held up to the window with the Alps behind, then reveal of range over wall and village.",
+  "tags": [
+   "shinkansen",
+   "beer",
+   "asahi super dry",
+   "can",
+   "hand",
+   "alps",
+   "window",
+   "blue sky"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 1.6,
+    "note": "can held in hand, brand readable",
+    "quality": "best"
+   },
+   {
+    "start": 3.0,
+    "end": 5.6,
+    "note": "alps over village, tidy composition",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "Asahi Super Dry branding 0-2s"
+  ],
+  "used_in": [
+   "pov-epic (Super Dry can shot, likely, 5.8s)"
+  ],
+  "people": "hand only"
+ },
+ {
+  "file": "PXL_20261130_033517570.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "105J8L5FPgGD4q6a7kTZlmAzKmsVZ9pAg",
+  "size_mb": 4.6,
+  "sha1": "3c2d40e1210f06c8f2f443c81f069634538b6a9c",
+  "type": "video",
+  "duration_s": 0.9,
+  "resolution": "3840x2160",
+  "fps": 29.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama",
+  "orientation": "landscape",
+  "description": "Under one second of Alps and autumn village. Single usable frame.",
+  "tags": [
+   "shinkansen",
+   "alps",
+   "village",
+   "autumn"
+  ],
+  "moments": [],
+  "flags": [
+   "too short to use as video, grab as a still"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20261130_033531294.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1y0BWuobaed2jfb8xM54zSelQIBOoADyi",
+  "size_mb": 9.4,
+  "sha1": "9d48459f901b9ab3cbd56bc659495d6ce1760569",
+  "type": "video",
+  "duration_s": 1.8,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-30",
+  "location": "Hokuriku Shinkansen, Toyama",
+  "orientation": "landscape",
+  "description": "Short pan past a diamond rail sign and a white pillar to snow peaks above an autumn hillside.",
+  "tags": [
+   "shinkansen",
+   "alps",
+   "autumn foliage",
+   "village",
+   "sign"
+  ],
+  "moments": [
+   {
+    "start": 1.0,
+    "end": 1.8,
+    "note": "peaks plus red-orange hillside plus village, good still",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "diamond sign 0-1s"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20261119_073216639.mp4",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1QjMibWADJbxegGzqIbCwEVUuXmUFguKR",
+  "size_mb": 1303.7,
+  "sha1": null,
+  "type": "video",
+  "duration_s": 519.7,
+  "resolution": "1920x1080",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-11-19",
+  "location": "Lake Kawaguchi, Mt Fuji behind",
+  "orientation": "portrait",
+  "description": "One unbroken 8m40s selfie take, man in grey tee talking to camera with Mt Fuji and the lake behind. Audio present. Light is steady dusk glow on the summit. No cuts, no b-roll.",
+  "tags": [
+   "talking head",
+   "selfie",
+   "mt fuji",
+   "lake kawaguchi",
+   "fuji",
+   "dusk",
+   "speech",
+   "to camera",
+   "long take"
+  ],
+  "moments": [
+   {
+    "start": 0,
+    "end": 519,
+    "note": "whole take: even framing, Fuji visible throughout",
+    "quality": "ok"
+   },
+   {
+    "start": 175,
+    "end": 178,
+    "note": "camera drifts, shows balcony rail and bare tree behind",
+    "quality": "poor"
+   }
+  ],
+  "flags": [
+   "no transcript yet, content of speech unknown",
+   "1080p only",
+   "HLG, tone-map before cutting",
+   "faces: presenter (appears to be Phil)"
+  ],
+  "used_in": [],
+  "people": "Phil (presenter)"
+ },
+ {
+  "file": "PXL_20260212_080121111.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "11UWxuleHQVB6Z9INy1soYHNNbzfAP-_0",
+  "size_mb": 137.5,
+  "sha1": "81d4899c7fa7c753a7fee3555fcab7099a3cadb8",
+  "type": "video",
+  "duration_s": 16.7,
+  "resolution": "3840x2160",
+  "fps": 60.0,
+  "hdr": "SDR",
+  "audio": true,
+  "date": "2026-02-12",
+  "location": "Rusutsu, roadside snow wall",
+  "orientation": "portrait",
+  "description": "Phil walking up to a head-high snow wall, snow angels in it, walks back to camera at 14s. Overcast, flat light.",
+  "tags": [
+   "rusutsu",
+   "snow wall",
+   "snow angel",
+   "phil",
+   "walking",
+   "deep snow",
+   "hokkaido",
+   "overcast",
+   "fun"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 5.0,
+    "note": "walks to wall, turns, faces camera",
+    "quality": "good"
+   },
+   {
+    "start": 5.5,
+    "end": 7.0,
+    "note": "snow angel in the wall (readable)",
+    "quality": "best"
+   },
+   {
+    "start": 11.0,
+    "end": 13.5,
+    "note": "second angel and jump out",
+    "quality": "good"
+   },
+   {
+    "start": 14.0,
+    "end": 16.0,
+    "note": "walks to camera, close, laughing",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "sRGB 4K, flat grey sky",
+   "face: Phil"
+  ],
+  "used_in": [],
+  "people": "Phil"
+ },
+ {
+  "file": "PXL_20260212_220109923.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1GC06mmXiMdVVB_m3R11KYj-5HrYJUjn_",
+  "size_mb": 41.4,
+  "sha1": "234e1449105a51e0c2189995fb9843e77052ae9a",
+  "type": "video",
+  "duration_s": 5.0,
+  "resolution": "3840x2160",
+  "fps": 60.0,
+  "hdr": "SDR",
+  "audio": true,
+  "date": "2026-02-12",
+  "location": "Rusutsu Resort, hotel window looking over car park",
+  "orientation": "landscape",
+  "description": "Window view of heavy snowfall over a car park and the resort hotel blocks. Snow thickens over 5 seconds.",
+  "tags": [
+   "rusutsu",
+   "hotel window",
+   "snowfall",
+   "car park",
+   "snow storm",
+   "resort",
+   "b-roll",
+   "establishing"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 5.0,
+    "note": "whole clip, snowfall builds, good establishing shot",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "cars in frame, no readable plates"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20260213_010528031.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "19_7Y-TlleQz_JUg6DsothEhKNyWxfS3x",
+  "size_mb": 111.7,
+  "sha1": "85062cf541cff9af73d0721e29fbce124eed76e0",
+  "type": "video",
+  "duration_s": 20.5,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-02-13",
+  "location": "Rusutsu, off-piste powder run",
+  "orientation": "portrait",
+  "description": "POV powder run on skis, flat light, snow-laden trees. Skis and legs visible at 7s, 10s, 13s. Last quarter is clean untracked powder with no gear in frame.",
+  "tags": [
+   "rusutsu",
+   "powder",
+   "pov",
+   "skiing",
+   "untracked",
+   "deep snow",
+   "trees",
+   "hokkaido",
+   "flat light"
+  ],
+  "moments": [
+   {
+    "start": 15.6,
+    "end": 20.5,
+    "note": "untracked powder, no gear in frame (Phil's pick)",
+    "quality": "best"
+   },
+   {
+    "start": 12.8,
+    "end": 14.2,
+    "note": "legs and ski tips in powder, strongest 'you are here' shot",
+    "quality": "best"
+   },
+   {
+    "start": 0.0,
+    "end": 6.0,
+    "note": "very flat, snow fills the frame, whiteout risk",
+    "quality": "poor"
+   }
+  ],
+  "flags": [
+   "HLG, tone-map",
+   "low contrast, push contrast about +18% in grade",
+   "duplicate: identical copy also in chat uploads",
+   "hero.mp4 is a 720p copy of this"
+  ],
+  "used_in": [
+   "pov-epic (from 15.6s)",
+   "hero.mp4",
+   "Don't go to Niseko test cut (No planning required)"
+  ],
+  "people": "Phil (legs only)",
+  "duplicates": [
+   "hero.mp4 (720p copy)",
+   "chat upload copy (exact)"
+  ]
+ },
+ {
+  "file": "PXL_20260214_031838169.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1ucWy11SkC9wZP3Xqbt7C3kaVbhib4uJH",
+  "size_mb": 41.7,
+  "sha1": "e68ea33df9950e3aa923afbb803bcb770410e044",
+  "type": "video",
+  "duration_s": 7.5,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-02-14",
+  "location": "Rusutsu, chairlift ride, sunny",
+  "orientation": "landscape",
+  "description": "Looking down from a four-seat chairlift past a lift tower and snowy birches, bright blue sky. Wind and bounce, fast.",
+  "tags": [
+   "rusutsu",
+   "chairlift",
+   "lift tower",
+   "birch trees",
+   "sunny",
+   "blue sky",
+   "b-roll",
+   "uphill"
+  ],
+  "moments": [
+   {
+    "start": 2.0,
+    "end": 5.0,
+    "note": "tower with sign passes close, strong parallax",
+    "quality": "best"
+   }
+  ],
+  "flags": [
+   "lift tower sign readable 3-5s"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20260216_004211035.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1JMmyFfIRYNLzD29GFEon3CAWXdZtkHNz",
+  "size_mb": 23.3,
+  "sha1": "0bfe8c99768eee00657605ee0df6a171b8783ff4",
+  "type": "video",
+  "duration_s": 4.1,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-02-16",
+  "location": "Rusutsu, chairlift in falling snow",
+  "orientation": "landscape",
+  "description": "Bubble-free chair, snow falling, droplets on the lens, empty chairs ahead on the cable.",
+  "tags": [
+   "rusutsu",
+   "chairlift",
+   "snowing",
+   "empty lift",
+   "cable",
+   "pine trees",
+   "b-roll"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "note": "cable and pine, soft grey, good mood shot",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "lens droplets"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20260216_005302635.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1VYhUPq-mFlsyVLkxEtXkTTa-FVQ59ce9",
+  "size_mb": 64.8,
+  "sha1": "1650f2d11a2310644e2286df66594b711e5874c3",
+  "type": "video",
+  "duration_s": 11.8,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-02-16",
+  "location": "Rusutsu, chairlift, snowing, empty mountain behind",
+  "orientation": "landscape",
+  "description": "Long chairlift ride up through falling snow, other chairs ahead, passenger helmet at 6s, big lift tower at 8-9s.",
+  "tags": [
+   "rusutsu",
+   "chairlift",
+   "snowing",
+   "uphill",
+   "lift tower",
+   "gondola in distance",
+   "helmet",
+   "b-roll"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 5.0,
+    "note": "wide view of empty lift line ahead",
+    "quality": "good"
+   },
+   {
+    "start": 7.5,
+    "end": 9.5,
+    "note": "tower passes close with chair ahead",
+    "quality": "best"
+   }
+  ],
+  "flags": [
+   "person's helmet visible 6-7s",
+   "duplicate: identical copy in chat uploads"
+  ],
+  "used_in": [],
+  "people": "stranger partial at 6s",
+  "duplicates": [
+   "chat upload copy (exact)"
+  ]
+ },
+ {
+  "file": "PXL_20260216_005709645.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "16hbOL-HbQ4oqWPG8vNYfUskbLfufLLm0",
+  "size_mb": 45.9,
+  "sha1": "ea3adc8c55801cb041ae316293c4c2254bd50147",
+  "type": "video",
+  "duration_s": 8.2,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-02-16",
+  "location": "Rusutsu, chairlift, looking up",
+  "orientation": "landscape",
+  "description": "Looking up past the cable at snow-covered firs and larch while rising. Low contrast grey sky.",
+  "tags": [
+   "rusutsu",
+   "chairlift",
+   "trees",
+   "firs",
+   "snow",
+   "upward",
+   "b-roll",
+   "cable"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 3.0,
+    "note": "snowy fir beside the cable, best frame at 1-2s",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "flat sky"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "PXL_20260217_002246225.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1RU01auWhshB00mKkBlcPyMXVi2D6ECxd",
+  "size_mb": 149.7,
+  "sha1": "fc9e391b16b41c436efb6055bff01cd5a29edf77",
+  "type": "video",
+  "duration_s": 27.3,
+  "resolution": "3840x2160",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": true,
+  "date": "2026-02-17",
+  "location": "Rusutsu, groomed run with distant volcanic peaks",
+  "orientation": "landscape",
+  "description": "Phone POV skiing a long groomed run on a clear day: rime-covered trees, volcanic peaks in the distance. Jacket sleeve blocks the lens at 26s.",
+  "tags": [
+   "rusutsu",
+   "groomed run",
+   "corduroy",
+   "rime",
+   "frosted trees",
+   "volcano",
+   "blue sky",
+   "pov",
+   "skiing",
+   "clear day"
+  ],
+  "moments": [
+   {
+    "start": 5.0,
+    "end": 12.0,
+    "note": "frosted trees left and right, peaks centre, steady",
+    "quality": "best"
+   },
+   {
+    "start": 17.0,
+    "end": 24.0,
+    "note": "wide open view, nice curve into trees",
+    "quality": "good"
+   },
+   {
+    "start": 0.0,
+    "end": 4.5,
+    "note": "snow only, pitch too steep to read",
+    "quality": "poor"
+   }
+  ],
+  "flags": [
+   "sleeve covers lens from 26s",
+   "HLG, tone-map"
+  ],
+  "used_in": [],
+  "people": "none"
+ },
+ {
+  "file": "VID-20261012-WA0000.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1I82e-SJ93jkwNluU2D6Yr0MnrYa7A-pe",
+  "size_mb": 13.1,
+  "sha1": "6dc49a66becf3edeb4379091fbcd41749660129f",
+  "type": "video",
+  "duration_s": 49.9,
+  "resolution": "720x1280",
+  "fps": 30.0,
+  "hdr": "SDR",
+  "audio": true,
+  "date": "unknown (WhatsApp receipt 2026-10-12)",
+  "location": "Rusutsu, gondola top station then powder run",
+  "orientation": "portrait",
+  "description": "Insta360 X5 snowboard footage from someone else: lift station walk-out, powder run with a rider in dark jacket and red backpack filmed from behind, a few falls, whiteout at 30s.",
+  "tags": [
+   "insta360",
+   "snowboard",
+   "powder",
+   "rusutsu",
+   "lift station",
+   "following shot",
+   "rider",
+   "whatsapp",
+   "third person"
+  ],
+  "moments": [
+   {
+    "start": 12.0,
+    "end": 28.0,
+    "note": "clean follow shots of rider carving powder",
+    "quality": "good"
+   },
+   {
+    "start": 36.0,
+    "end": 46.0,
+    "note": "best sun, rider turns toward camera",
+    "quality": "best"
+   },
+   {
+    "start": 0.0,
+    "end": 6.0,
+    "note": "lift station walk-out with two friendly faces",
+    "quality": "ok"
+   }
+  ],
+  "flags": [
+   "Insta360 watermark top-left all clip",
+   "burned-in 'OK LETS GO' text 0-1s",
+   "other people's faces 0-4s",
+   "motion glitch 8s",
+   "colour-fringe glitch 16s",
+   "whiteout 30s",
+   "720p only",
+   "source and permission not confirmed"
+  ],
+  "used_in": [],
+  "people": "friends of the filmer, faces visible 0-6s"
+ },
+ {
+  "file": "VID-20261012-WA0001.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1xotr0M4MWgQ6RGMBCK5pNAwo81l5_KSf",
+  "size_mb": 17.0,
+  "sha1": "e5a6fce0632a4c714c8fd5c3036c5761aa225d9e",
+  "type": "video",
+  "duration_s": 60.5,
+  "resolution": "720x1280",
+  "fps": 30.0,
+  "hdr": "SDR",
+  "audio": true,
+  "date": "unknown (WhatsApp receipt 2026-10-12)",
+  "location": "Rusutsu, bluebird day, gondola, lodge",
+  "orientation": "portrait",
+  "description": "Insta360 X5 bluebird day: summit view, rider in orange pack and red pants, gondola cabin, beer mugs and ramen at lunch, tiny-planet lodge shot, high five, selfie-stick riding.",
+  "tags": [
+   "insta360",
+   "bluebird",
+   "rusutsu",
+   "gondola",
+   "beer",
+   "ramen",
+   "lunch",
+   "tiny planet",
+   "high five",
+   "snowboard",
+   "selfie stick",
+   "volcano view",
+   "whatsapp"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 5.0,
+    "note": "volcano view down the run, camera shadow",
+    "quality": "best"
+   },
+   {
+    "start": 6.0,
+    "end": 11.0,
+    "note": "rider in red pants passes close",
+    "quality": "good"
+   },
+   {
+    "start": 28.0,
+    "end": 29.5,
+    "note": "two big beer mugs cheers, ramen bowl in foreground",
+    "quality": "best"
+   },
+   {
+    "start": 40.0,
+    "end": 43.0,
+    "note": "selfie of rider in blue goggles, slope behind",
+    "quality": "good"
+   },
+   {
+    "start": 44.0,
+    "end": 47.0,
+    "note": "wide run with riders, sun low",
+    "quality": "good"
+   }
+  ],
+  "flags": [
+   "Insta360 watermark all clip",
+   "burned-in 'BLUE DREAM' title text 0-8s",
+   "faces: gondola man 18-20s, lunch table 28s, high five 32-34s",
+   "blur-only frames at 12s and 16s",
+   "720p only",
+   "source and permission not confirmed"
+  ],
+  "used_in": [
+   "Don't go to Niseko test cut (opener 0-4s, selfie 40-42s, end card background 44-46s)"
+  ],
+  "people": "friends of the filmer"
+ },
+ {
+  "file": "VID-20261012-WA0002.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1HQGo_bU6C7K70XXh9J98Ln5ikI0GLYMG",
+  "size_mb": 13.8,
+  "sha1": "300e2f8b65ce3c5189230095944529233583a94f",
+  "type": "video",
+  "duration_s": 58.7,
+  "resolution": "720x1280",
+  "fps": 30.0,
+  "hdr": "SDR",
+  "audio": true,
+  "date": "unknown (WhatsApp receipt 2026-10-12)",
+  "location": "Rusutsu, overcast, lower run to base lodge",
+  "orientation": "portrait",
+  "description": "Insta360 X5 grey day: repeated falls and tumbles, tiny-planet crash at 32-34s, two riders following the camera, base building.",
+  "tags": [
+   "insta360",
+   "falls",
+   "crash",
+   "wipeout",
+   "tiny planet",
+   "snowboard",
+   "overcast",
+   "rusutsu",
+   "whatsapp",
+   "funny"
+  ],
+  "moments": [
+   {
+    "start": 8.0,
+    "end": 12.0,
+    "note": "upside-down tumble in the distance",
+    "quality": "good"
+   },
+   {
+    "start": 18.0,
+    "end": 22.0,
+    "note": "crash then rider recovers, close",
+    "quality": "good"
+   },
+   {
+    "start": 32.0,
+    "end": 35.0,
+    "note": "tiny planet with rider sliding",
+    "quality": "best"
+   },
+   {
+    "start": 36.0,
+    "end": 41.0,
+    "note": "two riders follow camera, clean",
+    "quality": "ok"
+   }
+  ],
+  "flags": [
+   "Insta360 watermark all clip",
+   "faces 36-41s",
+   "720p only",
+   "source and permission not confirmed"
+  ],
+  "used_in": [],
+  "people": "friends of the filmer"
+ },
+ {
+  "file": "VID-20261012-WA0004.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "163P1YRm4Q85u0hsAd4Q6xRVuXQ4QqP9I",
+  "size_mb": 2.1,
+  "sha1": "f4d24c8356c7e7c541e9344c058babdf266dc45a",
+  "type": "video",
+  "duration_s": 6.2,
+  "resolution": "1280x720",
+  "fps": 30.0,
+  "hdr": "SDR",
+  "audio": true,
+  "date": "unknown (WhatsApp receipt 2026-10-12)",
+  "location": "Rusutsu, tree line off run",
+  "orientation": "portrait",
+  "description": "Rider sits cross-legged in powder as if meditating, green mirror goggles, snow falling. Locked-off, calm.",
+  "tags": [
+   "meditating",
+   "rider",
+   "snow falling",
+   "calm",
+   "powder",
+   "goggles",
+   "snowboard",
+   "rusutsu",
+   "funny"
+  ],
+  "moments": [
+   {
+    "start": 0.0,
+    "end": 6.2,
+    "note": "whole clip, steady frame, good for a punchline or 'you enjoy' beat",
+    "quality": "best"
+   }
+  ],
+  "flags": [
+   "goggles cover most of the face",
+   "1280x720 source"
+  ],
+  "used_in": [
+   "Don't go to Niseko test cut (You enjoy)"
+  ],
+  "people": "friend, goggles on"
+ },
+ {
+  "file": "hero.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1bpXWMET38GJ5QPkBWX1p2X2k2e-bbfzq",
+  "size_mb": 2.2,
+  "sha1": "4c994a73e14c57d507ef7a10362bc16de33a7a80",
+  "type": "video",
+  "duration_s": 20.5,
+  "resolution": "720x1280",
+  "fps": 30.0,
+  "hdr": "HLG",
+  "audio": false,
+  "date": "2026-02-13",
+  "location": "copy of PXL_20260213_010528031",
+  "orientation": "portrait",
+  "description": "720p copy of the powder POV run. Not a new clip.",
+  "tags": [
+   "duplicate",
+   "powder",
+   "pov"
+  ],
+  "moments": [],
+  "flags": [
+   "DUPLICATE of PXL_20260213_010528031.mp4 at 720p; use the original"
+  ],
+  "used_in": [],
+  "people": "Phil (legs only)",
+  "duplicates": [
+   "PXL_20260213_010528031.mp4"
+  ]
+ },
+ {
+  "file": "test-myth-720.mp4",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1-X0psI1w6a8_HS_HGeguw_0lyMcWv6kq",
+  "size_mb": 2.7,
+  "sha1": "6fbfde7837af9a0611231c59026260569ec5201e",
+  "type": "video",
+  "duration_s": 14.9,
+  "resolution": "720x1280",
+  "fps": 30.0,
+  "hdr": "SDR",
+  "audio": false,
+  "date": "2026-12",
+  "location": "finished Reel test cut",
+  "orientation": "portrait",
+  "description": "Test edit, not source footage: 'Don't go to Niseko. Go to Rusutsu like a local.' then food, powder, 'We do the work. You enjoy.' and an end card for SnoSearch x Noren & Lantern, January 16 to 24.",
+  "tags": [
+   "reel",
+   "edit",
+   "niseko",
+   "rusutsu",
+   "end card",
+   "snosearch",
+   "finished cut"
+  ],
+  "moments": [],
+  "flags": [
+   "derived edit, move to a Finished folder",
+   "end card dates need checking against current trip"
+  ],
+  "used_in": [],
+  "people": "friends of the filmer"
+ },
+ {
+  "file": "DSCF0451.JPG",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1QOjEvJirHAfL35pJ_N4x6AbNR5qtGh88",
+  "size_mb": 13.2,
+  "sha1": "2a3952aaf05e526fd5967220cb9057659e0e0a85",
+  "type": "photo",
+  "date": "unknown (Nov 2026 trip, Fuji camera)",
+  "location": "Lake Kawaguchi",
+  "orientation": "landscape",
+  "description": "Mt Fuji across Lake Kawaguchi at dusk, warm light on the cloud, deep blue water.",
+  "tags": [
+   "mt fuji",
+   "lake kawaguchi",
+   "dusk",
+   "sunset",
+   "water",
+   "landscape"
+  ],
+  "flags": [
+   "6240x3512 Fuji camera file, best photo in the set"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "DSCF0498.JPG",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1EEfQPSiz0lNL17D_I5jQlSus_JgtWCnF",
+  "size_mb": 13.5,
+  "sha1": "36ea3d4c271d58183ef5b89775c170f1ee7a3b5b",
+  "type": "photo",
+  "date": "unknown (Nov 2026 trip, Fuji camera)",
+  "location": "Kawaguchiko area",
+  "orientation": "landscape",
+  "description": "Close-up of red maple leaves against blue sky.",
+  "tags": [
+   "maple",
+   "momiji",
+   "autumn",
+   "red leaves",
+   "close-up",
+   "foliage"
+  ],
+  "flags": [],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "DSCF0512.JPG",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "19cY0gyMrVH9_A8XPUk0xXDimGA-MpUPX",
+  "size_mb": 14.4,
+  "sha1": "8731aa885f4f07a33d071464b055f0a7ac6662f4",
+  "type": "photo",
+  "date": "unknown (Nov 2026 trip, Fuji camera)",
+  "location": "Kawaguchiko area",
+  "orientation": "landscape",
+  "description": "Maple canopy, red and orange, sky through the branches.",
+  "tags": [
+   "maple",
+   "momiji",
+   "autumn",
+   "foliage",
+   "trees",
+   "red"
+  ],
+  "flags": [],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "DSCF0514.JPG",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1DaxVZ3Nr-ICEDAWiVLOL7fmNlVKGzX15",
+  "size_mb": 14.7,
+  "sha1": "f06dce9f0787445e0af87b759c66a92d91dedff3",
+  "type": "photo",
+  "date": "unknown (Nov 2026 trip, Fuji camera)",
+  "location": "Kawaguchiko area",
+  "orientation": "landscape",
+  "description": "Maple branches in red and orange with a dark trunk framing left.",
+  "tags": [
+   "maple",
+   "momiji",
+   "autumn",
+   "foliage",
+   "branches"
+  ],
+  "flags": [],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20261130_033107557.RAW-01.COVER.jpg",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1E0q38Sp-S0czxmOh7YumjJO8XNj4FyL3",
+  "size_mb": 2.1,
+  "sha1": "fd6367ae8b469a93a5002510fe099c9e6b15dc17",
+  "type": "photo",
+  "date": "2026-11-30",
+  "location": "Toyama plain from the Hokuriku Shinkansen",
+  "orientation": "landscape",
+  "description": "Snow-capped Alps behind an autumn hillside and a small farming village, from the train.",
+  "tags": [
+   "alps",
+   "autumn",
+   "village",
+   "hillside",
+   "train",
+   "landscape",
+   "burst"
+  ],
+  "flags": [
+   "near-duplicate burst: three frames 1-2s apart, keep one",
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20261130_033108510.RAW-01.COVER.jpg",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1AlhIvDGZyz93kYIAMIYPl76gerW1_HoS",
+  "size_mb": 2.2,
+  "sha1": "7a841d6a4166c27da2cb41dd13743ce0133ea084",
+  "type": "photo",
+  "date": "2026-11-30",
+  "location": "Toyama plain from the Hokuriku Shinkansen",
+  "orientation": "landscape",
+  "description": "Snow-capped Alps behind an autumn hillside and a small farming village, from the train.",
+  "tags": [
+   "alps",
+   "autumn",
+   "village",
+   "hillside",
+   "train",
+   "landscape",
+   "burst"
+  ],
+  "flags": [
+   "near-duplicate burst: three frames 1-2s apart, keep one",
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20261130_033109426.RAW-01.COVER.jpg",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1VSow0uyGygH9Z5ahOkgXKawOK_ZiD3jy",
+  "size_mb": 2.2,
+  "sha1": "06b467f873b096dd1d4bc4afd3972dd1f9c71ee1",
+  "type": "photo",
+  "date": "2026-11-30",
+  "location": "Toyama plain from the Hokuriku Shinkansen",
+  "orientation": "landscape",
+  "description": "Snow-capped Alps behind an autumn hillside and a small farming village, from the train.",
+  "tags": [
+   "alps",
+   "autumn",
+   "village",
+   "hillside",
+   "train",
+   "landscape",
+   "burst"
+  ],
+  "flags": [
+   "near-duplicate burst: three frames 1-2s apart, keep one",
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20261130_033521919.RAW-01.COVER.jpg",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1tXfsiT3Kce7Fskt2ho4ijB6-4SWHRH3u",
+  "size_mb": 2.0,
+  "sha1": "4d12729f9b986fb9320e1ff0f85b7207f9f93cf2",
+  "type": "photo",
+  "date": "2026-11-30",
+  "location": "Toyama plain from the Hokuriku Shinkansen",
+  "orientation": "landscape",
+  "description": "Alps ridge above evergreens and a rail-side concrete ledge.",
+  "tags": [
+   "alps",
+   "train",
+   "evergreen",
+   "ridge",
+   "snow peaks"
+  ],
+  "flags": [
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20261130_050204932.RAW-01.COVER.jpg",
+  "drive_folder": "Noren & Lantern inbox",
+  "drive_id": "1MeE6H8mEIqLzgZ1amgLmmtQTAQlB11x_",
+  "size_mb": 1.4,
+  "sha1": "b64056f4879f47a91c17e2c457339646a9901089",
+  "type": "photo",
+  "date": "2026-11-30",
+  "location": "unconfirmed, Nov 30 afternoon",
+  "orientation": "portrait",
+  "description": "Snow-capped peak beside city buildings at the edge of a station area. Location not confirmed.",
+  "tags": [
+   "snow peak",
+   "city",
+   "buildings",
+   "blue sky",
+   "vertical"
+  ],
+  "flags": [
+   "location unconfirmed",
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "19df6461-0ef4-4ca2-9dba-fa76317d8058.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1QIkNGaO706xbY8Vl-CI1et4PqUIH6_hG",
+  "size_mb": 2.6,
+  "sha1": "b1c49edefb3cfe33b0d5239128cfa2b0e78320fd",
+  "type": "photo",
+  "date": "unknown",
+  "location": "unconfirmed, counter restaurant",
+  "orientation": "portrait",
+  "description": "Chilled tofu with bonito flakes and spring onion in a red lacquer bowl at a counter.",
+  "tags": [
+   "tofu",
+   "hiyayakko",
+   "food",
+   "izakaya",
+   "red bowl",
+   "counter"
+  ],
+  "flags": [
+   "no date, name is an app-generated id"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20260213_094247817.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "14KMQ0huEbwiyuy2dh92CGaCJNDmoxjev",
+  "size_mb": 1.9,
+  "sha1": "d6fbd9143fbdb5ddb505e36e9a16a8bc7fd1738c",
+  "type": "photo",
+  "date": "2026-02-13",
+  "location": "Rusutsu",
+  "orientation": "landscape",
+  "description": "Sake flight of three on a wooden board with the menu card, citrus and a glass of water.",
+  "tags": [
+   "sake",
+   "sake flight",
+   "tasting",
+   "menu card",
+   "table",
+   "hokkaido sake"
+  ],
+  "flags": [
+   "menu card text readable"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20260213_103043930.MP.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1Fh1qhItekZeqZyOuRQc8jUtg_qUMIwyG",
+  "size_mb": 3.3,
+  "sha1": "93ffa011e603f73703bf05cc3ebf4e41155062a3",
+  "type": "photo",
+  "date": "2026-02-13",
+  "location": "Rusutsu",
+  "orientation": "portrait",
+  "description": "Kamameshi rice pot with mushroom, carrot and red chilli, two yuzu halves beside it, wooden tray.",
+  "tags": [
+   "kamameshi",
+   "rice pot",
+   "yuzu",
+   "food",
+   "dinner"
+  ],
+  "flags": [
+   "motion photo file"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20260213_231651771.RAW-01.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1Eii-zapiqQIUzrPxoS2J9rbbdCcQrvAV",
+  "size_mb": 1.3,
+  "sha1": "6c1feabe56d44eb52d95ee49becf2180bf5b0cb9",
+  "type": "photo",
+  "date": "2026-02-13",
+  "location": "Rusutsu Resort",
+  "orientation": "landscape",
+  "description": "Hotel breakfast tray: crab legs, sashimi plate, salmon sushi, miso, coffee.",
+  "tags": [
+   "breakfast",
+   "crab",
+   "sashimi",
+   "sushi",
+   "hotel",
+   "tray",
+   "food"
+  ],
+  "flags": [
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20260214_105802180.RAW-01.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "18fLi7z07QgDkGTWjftDsAR_g7DDShASf",
+  "size_mb": 1.9,
+  "sha1": "4ac408beb21792cfbff2184d70120052a03dfaa1",
+  "type": "photo",
+  "date": "2026-02-14",
+  "location": "Rusutsu Resort",
+  "orientation": "landscape",
+  "description": "Crab leg buffet display heaped in a steel bowl over a heater.",
+  "tags": [
+   "crab",
+   "buffet",
+   "hokkaido",
+   "seafood",
+   "display",
+   "food"
+  ],
+  "flags": [
+   "paired with a RAW .dng not downloaded"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20260215_051718776.PORTRAIT.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1JYK5lmX59R2lCkIr_sOkeFVCsOBsQ545",
+  "size_mb": 1.0,
+  "sha1": "e7143dc7aa0686a5e3ea883b9dec4e43f1638620",
+  "type": "photo",
+  "date": "2026-02-15",
+  "location": "Rusutsu",
+  "orientation": "portrait",
+  "description": "Sake in a wooden masu box branded RUSUTSU.",
+  "tags": [
+   "sake",
+   "masu",
+   "rusutsu",
+   "branded",
+   "drink",
+   "close-up"
+  ],
+  "flags": [
+   "branding readable"
+  ],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ },
+ {
+  "file": "PXL_20260218_030851201.PORTRAIT.jpg",
+  "drive_folder": "Noren & Lantern inbox / Rusutsu Inbox",
+  "drive_id": "1On11pInFjrc9mC7GFyDfI6KTR5hRt1FQ",
+  "size_mb": 1.3,
+  "sha1": "6ed8d85b0b8e43e1bcd834b39561ef800fd0530b",
+  "type": "photo",
+  "date": "2026-02-18",
+  "location": "Rusutsu area",
+  "orientation": "landscape",
+  "description": "Miso ramen with nori and chashu in a black bowl, water glass beside.",
+  "tags": [
+   "ramen",
+   "miso ramen",
+   "nori",
+   "chashu",
+   "food",
+   "counter"
+  ],
+  "flags": [],
+  "used_in": [],
+  "people": "none",
+  "moments": []
+ }
+]
