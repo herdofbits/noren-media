@@ -84,7 +84,9 @@ for i, cut in enumerate(spec['cuts']):
 # Merge one-word fragments split by a cut into the next line ("of" + "tourists.").
 m = []
 for c in caps:
-    if m and len(m[-1]['text'].split()) == 1 and m[-1]['text'][-1:] not in '.?!,' and c['start'] - m[-1]['end'] < 0.1:
+    lone_prev = m and len(m[-1]['text'].split()) == 1 and m[-1]['text'][-1:] not in '.?!,'
+    lone_next = m and len(c['text'].split()) == 1 and m[-1]['text'][-1:] not in '.?!,' and len(m[-1]['text'].split()) < 6
+    if (lone_prev or lone_next) and c.get('style') != 'hook' and c['start'] - m[-1]['end'] < 0.1:
         m[-1] = dict(m[-1], text=m[-1]['text'] + ' ' + c['text'], end=c['end'])
     else:
         m.append(c)

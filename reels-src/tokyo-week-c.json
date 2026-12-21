@@ -125,15 +125,15 @@
    "start": 1.0,
    "cut": 8,
    "offset": 0,
-   "dur": 1.26,
+   "dur": 1.77,
    "boxCaptions": true
   },
   {
    "src": "clips/woods-onsen.mp4",
    "start": 2.0,
    "cut": 8,
-   "offset": 1.26,
-   "dur": 2.58,
+   "offset": 1.77,
+   "dur": 2.07,
    "boxCaptions": true
   }
  ]
