@@ -36,9 +36,10 @@ export const CaptionLine: React.FC<{c: Caption; y?: number; hookY?: number}> = (
         {words.map((w, i) => {
           const isRed = redSet.has(strip(w));
           return (
+            <React.Fragment key={i}>
             <span
-              key={i}
               style={{
+                whiteSpace: 'nowrap',
                 color: isRed ? RED : '#FFFFFF',
                 WebkitTextStroke: `${stroke}px ${isRed ? '#FFFFFF' : NAVY}`,
                 paintOrder: 'stroke fill',
@@ -46,8 +47,9 @@ export const CaptionLine: React.FC<{c: Caption; y?: number; hookY?: number}> = (
               }}
             >
               {w}
-              {i < words.length - 1 ? ' ' : ''}
             </span>
+            {i < words.length - 1 ? ' ' : ''}
+            </React.Fragment>
           );
         })}
       </div>

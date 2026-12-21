@@ -92,6 +92,14 @@ caps = m
 if hook:
     end = sum(c['dur'] for c in clips[:hook.get('until_cut', 0) + 1])
     caps.insert(0, {'text': hook['text'], 'start': 0, 'end': round(end, 3), 'red': hook.get('red', []), 'style': 'hook'})
+# Cutaways: muted b-roll laid over the talking head while his voice keeps running.
+# spec "broll": [{"src": "clips/x.mp4", "start": s, "cut": i, "offset": s, "dur": s}] (offset from cut i's start)
+cut_at = [c['at'] for c in clips]
+for b in spec.get('broll', []):
+    bat_f = round((cut_at[b['cut']] + b.get('offset', 0)) * FPS)
+    bd_f = round(b['dur'] * FPS)
+    clips.append({'src': b['src'], 'at': bat_f / FPS, 'dur': bd_f / FPS, 'start': b.get('start', 0),
+                  'volume': 0, 'zoom': b.get('zoom', 1.0)})
 props = {'clips': clips, 'captions': caps, 'captionY': spec.get('captionY', 1450), 'hookY': spec.get('hookY', 1250)}
 if spec.get('endCard'): props['endCard'] = spec['endCard']
 json.dump(props, sys.stdout, indent=1, ensure_ascii=False)
