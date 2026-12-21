@@ -7,7 +7,8 @@ spec = {
   "hook": {"text": "...", "red": ["TOKYO."], "until_cut": 0},  # hook over cuts 0..N, no captions under it
   "red": ["NEW", "YORK."], "max_words": 4, "punch": 1.08,
   "captionY": 1450, "hookY": 1250, "endCard": {...}, "fix": {"Ryokan": "ryokan"},
-  "snap": true                               # move cut points to real silence (default on)
+  "snap": true                               # move cut points to real silence (default on);
+                                             # unreliable on windy or lake audio: set false and hand-set cuts
 }
 Whisper word times run short at word ends, so every cut is snapped: the end moves forward to
 the first 60 ms of quiet (up to 0.35 s), the start moves back to the last quiet before speech
@@ -59,14 +60,14 @@ for i, (key, s0, e0) in enumerate(spec['cuts']):
                   'zoom': spec.get('punch', 1.08) if i % 2 else 1.0, 'fade': 2})
     if hook and i <= hook.get('until_cut', 0):
         at += dur; continue
-    ws = [w for w in S['words'] if w['start'] >= s0 - 0.05 and w['start'] < e0]
+    ws = [w for w in S['words'] if s0 - 0.02 <= (w['start'] + w['end']) / 2 <= e0]  # word midpoint inside the cut
     cur = []
     for j, w in enumerate(ws):
         cur.append(w)
         nxt = ws[j + 1] if j + 1 < len(ws) else None
         if w['w'][-1:] in '.,?!' or len(cur) >= maxw or nxt is None or nxt['start'] - w['end'] > 0.35:
             text = ' '.join(fix.get(x['w'], x['w']) for x in cur)
-            if not caps or caps[-1]['text'][-1:] in '.?!' or cur[0] is ws[0]:
+            if not caps or caps[-1]['text'][-1:] in '.?!':
                 text = text[:1].upper() + text[1:]
             st = at + max(0, cur[0]['start'] - s)
             en = at + min(dur, (nxt['start'] if nxt else e) - s)

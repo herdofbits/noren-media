@@ -1,14 +1,74 @@
 {
-  "sources": {
-    "a": {"src": "clips/fuji-tokyo.mp4", "words": "reels-src/tokyo-week.words.json"},
-    "b": {"src": "clips/fuji-ryokan.mp4", "words": "reels-src/tokyo-week.ryokan-words.json"}
+ "sources": {
+  "a": {
+   "src": "clips/fuji-tokyo.mp4",
+   "words": "reels-src/tokyo-week.words.json"
   },
-  "cuts": [["a", 4.56, 5.94], ["a", 6.82, 7.48], ["a", 8.20, 10.90], ["a", 12.24, 14.60], ["a", 18.32, 18.66], ["b", 3.62, 6.72]],
-  "hook": {"text": "Do not spend the whole week in Tokyo.", "red": ["TOKYO."], "until_cut": 0},
-  "red": ["NEW", "YORK."],
-  "fix": {"Ryokan": "ryokan", "Onsen": "onsen"},
-  "max_words": 4,
-  "captionY": 1450,
-  "hookY": 1250,
-  "endCard": {"text": "Send this to your Tokyo-only friend.", "sub": "@PHIL_MCMAN", "dur": 1.6}
+  "b": {
+   "src": "clips/fuji-ryokan.mp4",
+   "words": "reels-src/tokyo-week.ryokan-words.json"
+  }
+ },
+ "cuts": [
+  [
+   "a",
+   4.48,
+   6.1
+  ],
+  [
+   "a",
+   6.74,
+   7.72
+  ],
+  [
+   "a",
+   8.12,
+   9.31
+  ],
+  [
+   "a",
+   10.13,
+   11.02
+  ],
+  [
+   "a",
+   12.16,
+   14.64
+  ],
+  [
+   "a",
+   18.24,
+   18.72
+  ],
+  [
+   "b",
+   3.54,
+   6.84
+  ]
+ ],
+ "hook": {
+  "text": "Do not spend the whole week in Tokyo.",
+  "red": [
+   "TOKYO."
+  ],
+  "until_cut": 0
+ },
+ "red": [
+  "NEW",
+  "YORK."
+ ],
+ "fix": {
+  "Ryokan": "ryokan",
+  "Onsen": "onsen",
+  "Ginza": "Ginza."
+ },
+ "max_words": 4,
+ "captionY": 1450,
+ "hookY": 1250,
+ "endCard": {
+  "text": "Send this to your Tokyo-only friend.",
+  "sub": "@PHIL_MCMAN",
+  "dur": 1.6
+ },
+ "snap": false
 }
