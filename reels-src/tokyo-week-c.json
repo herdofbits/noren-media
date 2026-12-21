@@ -25,7 +25,6 @@
    8.12,
    9.33,
    {
-    "fadeOut": 0,
     "drop": [
      "that"
     ]
@@ -39,12 +38,12 @@
   [
    "a",
    12.47,
-   14.15
+   14.2
   ],
   [
    "a",
    14.82,
-   15.21
+   15.23
   ],
   [
    "a",
@@ -54,7 +53,7 @@
   [
    "a",
    18.24,
-   19.98
+   20.04
   ],
   [
    "b",
@@ -69,10 +68,7 @@
   ],
   "until_cut": 0
  },
- "red": [
-  "NEW",
-  "YORK."
- ],
+ "red": [],
  "fix": {
   "Ryokan": "ryokan",
   "Onsen": "onsen",
@@ -97,14 +93,16 @@
    "start": 0.5,
    "cut": 6,
    "offset": 0,
-   "dur": 0.92
+   "dur": 0.92,
+   "boxCaptions": true
   },
   {
    "src": "clips/kyoto-crowd-2.mp4",
    "start": 0.2,
    "cut": 6,
    "offset": 0.92,
-   "dur": 1.4
+   "dur": 1.4,
+   "boxCaptions": true
   },
   {
    "src": "clips/kiso-street.mp4",
@@ -126,7 +124,8 @@
    "start": 2.0,
    "cut": 8,
    "offset": 1.7,
-   "dur": 2.08
+   "dur": 2.08,
+   "boxCaptions": true
   }
  ]
 }

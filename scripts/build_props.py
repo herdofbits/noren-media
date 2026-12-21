@@ -63,7 +63,7 @@ for i, cut in enumerate(spec['cuts']):
     dur = dur_f / FPS; at = at_f / FPS
     clips.append({'src': S['src'], 'at': at, 'dur': dur, 'start': round(s, 3),
                   'zoom': spec.get('punch', 1.08) if i % 2 else 1.0,
-                  'fadeIn': opt.get('fadeIn', 2), 'fadeOut': opt.get('fadeOut', 2)})
+                  'fadeIn': opt.get('fadeIn', 0), 'fadeOut': opt.get('fadeOut', 0)})  # hard cuts keep the room tone continuous; add a 1-frame fade only if a cut clicks
     if hook and i <= hook.get('until_cut', 0):
         at_f += dur_f; continue
     ws = [w for w in S['words'] if s0 - 0.02 <= (w['start'] + w['end']) / 2 <= e0
