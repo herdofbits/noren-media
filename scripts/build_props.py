@@ -95,14 +95,19 @@ if hook:
 # Cutaways: muted b-roll laid over the talking head while his voice keeps running.
 # spec "broll": [{"src": "clips/x.mp4", "start": s, "cut": i, "offset": s, "dur": s}] (offset from cut i's start)
 cut_at = [c['at'] for c in clips]
+cut_dur = [c['dur'] for c in clips]
 for b in spec.get('broll', []):
     bat_f = round((cut_at[b['cut']] + b.get('offset', 0)) * FPS)
-    bd_f = round(b['dur'] * FPS)
+    if b['dur'] == 'rest':   # cover the rest of the cut exactly, so no A-roll frames flash through
+        bd_f = round((cut_at[b['cut']] + cut_dur[b['cut']]) * FPS) - bat_f
+    else:
+        bd_f = round(b['dur'] * FPS)
     clips.append({'src': b['src'], 'at': bat_f / FPS, 'dur': bd_f / FPS, 'start': b.get('start', 0),
                   'volume': 0, 'zoom': b.get('zoom', 1.0)})
 for b in spec.get('broll', []):
     if b.get('boxCaptions'):
-        a0 = cut_at[b['cut']] + b.get('offset', 0); a1 = a0 + b['dur']
+        a0 = cut_at[b['cut']] + b.get('offset', 0)
+        a1 = cut_at[b['cut']] + cut_dur[b['cut']] if b['dur'] == 'rest' else a0 + b['dur']
         for c in caps:
             if c.get('style') != 'hook' and c['start'] < a1 - 0.05 and c['end'] > a0 + 0.05:
                 c['box'] = True

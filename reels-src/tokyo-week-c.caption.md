@@ -12,7 +12,7 @@ Send this to your Tokyo-only friend.
 #japantravel #tokyo #japantrip #traveltips
 
 Location: Lake Kawaguchi
-Alt text: Phil talking to camera on a lakeside balcony with Mt Fuji behind him, saying not to spend a whole week in Tokyo because Ginza now feels like New York. Cutaways show a packed Kyoto shopping street, an empty misty post town in the Kiso valley, a ryokan room with a garden view, and an outdoor onsen in snowy woods in Akita.
+Alt text: Phil talking to camera on a lakeside balcony with Mt Fuji behind him, saying not to spend a whole week in Tokyo because Ginza now feels like New York. Cutaways show a packed Kyoto shopping street, an empty misty post town, a ryokan room with a garden view, and an outdoor onsen in snowy woods.
 Cover: 0.5 s (hook on screen)
 Audio: Phil's voice; add a trending sound low under it in the app.
 

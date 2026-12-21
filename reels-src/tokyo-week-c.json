@@ -23,7 +23,7 @@
   [
    "a",
    8.12,
-   9.33,
+   9.27,
    {
     "drop": [
      "that"
@@ -58,7 +58,10 @@
   [
    "b",
    3.96,
-   8.97
+   8.97,
+   {
+    "fadeOut": 6
+   }
   ]
  ],
  "hook": {
@@ -101,7 +104,7 @@
    "start": 0.2,
    "cut": 6,
    "offset": 0.92,
-   "dur": 1.4,
+   "dur": "rest",
    "boxCaptions": true
   },
   {
@@ -109,7 +112,8 @@
    "start": 0.3,
    "cut": 7,
    "offset": 0,
-   "dur": 1.74
+   "dur": "rest",
+   "boxCaptions": true
   },
   {
    "src": "clips/ryokan-room.mp4",

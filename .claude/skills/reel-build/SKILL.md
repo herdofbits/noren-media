@@ -30,6 +30,8 @@ Gives word timings. On-screen text must be Phil's words exactly; only fix mishea
 Talking head: write `reels-src/<slug>.json` for `scripts/build_props.py` (see the docstring): the cuts in source seconds, the hook (spoken line, shown from 0.0 over cut 0), red keywords, `captionY` 1450 and `hookY` 1350 so text sits on the chest, not the face, and the end card with the one ask.
 - Cut every filler ("I think", "you know", false starts). No gap over 0.4 s. Jump cuts alternate zoom 1.0 / 1.08 automatically.
 - Whisper word times can be off by up to 0.3 s. Set every cut point from the audio itself (20 ms RMS around the boundary), not from the words file. Outdoor takes (lake, wind) defeat the auto-snap: set `"snap": false` and hand-set cuts. When a word runs straight into the next one, end the cut in the shallow dip and use `{"fadeOut": 0}`; drop a stray edge word from the captions with `{"drop": ["that"]}`.
+- Cutaways: add `broll` entries to the spec (`cut`, `offset`, `dur`, `src`, `start`). Use `"dur": "rest"` for the last cutaway in a cut so it covers to the frame. `boxCaptions: true` on any pale or busy shot. Cutaways must show the place the words name; never put one place's footage under another place's name.
+- End the last spoken cut with `{"fadeOut": 6}` so the voice doesn't drop to silence at the end card.
 - The caption may say more than the video, but it must not promise something the video doesn't say.
 - B-roll or photo Reels: write the props JSON directly (`studio/src/types.ts`): clips with `at`/`dur`, `type: image` with `panFrom`/`panTo` for photos, captions at the default `captionY` 1100, `hookY` 720.
 ```
@@ -47,7 +49,7 @@ About 7 s of render per second of Reel in the cloud workspace. Check a few still
 ```
 ../scripts/qa.sh ../reels/<slug>.mp4 <max_s> 
 ```
-Max 15 s (aim 14.5) for anything meant for trending audio; otherwise 20. Zero whiteout frames. Then open the contact sheet and look.
+If QA shows a lone whiteout frame and the source clip is clean at that point, it is a render glitch: re-render. Max 15 s (aim 14.5) for anything meant for trending audio; otherwise 20. Zero whiteout frames. Then open the contact sheet and look.
 
 ## 7. Review, then deliver
 - Send the file, spec and caption to the `reviewer` agent. Fix what it fails and re-run QA.
