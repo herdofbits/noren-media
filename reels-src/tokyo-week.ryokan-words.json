@@ -1,0 +1,321 @@
+{
+ "words": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "second",
+   "start": 0.24,
+   "end": 0.44
+  },
+  {
+   "w": "thing",
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "w": "I'd",
+   "start": 0.58,
+   "end": 0.78
+  },
+  {
+   "w": "suggest",
+   "start": 0.78,
+   "end": 1.1
+  },
+  {
+   "w": "and",
+   "start": 1.1,
+   "end": 1.52
+  },
+  {
+   "w": "sort",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "w": "of",
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "w": "relate",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "w": "to",
+   "start": 2.1,
+   "end": 2.24
+  },
+  {
+   "w": "those",
+   "start": 2.24,
+   "end": 2.36
+  },
+  {
+   "w": "two",
+   "start": 2.36,
+   "end": 2.7
+  },
+  {
+   "w": "is",
+   "start": 2.7,
+   "end": 3.24
+  },
+  {
+   "w": "do",
+   "start": 3.62,
+   "end": 3.9
+  },
+  {
+   "w": "at",
+   "start": 4.22,
+   "end": 4.36
+  },
+  {
+   "w": "least",
+   "start": 4.36,
+   "end": 4.48
+  },
+  {
+   "w": "one",
+   "start": 4.48,
+   "end": 4.72
+  },
+  {
+   "w": "night",
+   "start": 4.72,
+   "end": 4.98
+  },
+  {
+   "w": "in",
+   "start": 4.98,
+   "end": 5.18
+  },
+  {
+   "w": "a",
+   "start": 5.18,
+   "end": 5.28
+  },
+  {
+   "w": "Ryokan",
+   "start": 5.28,
+   "end": 5.66
+  },
+  {
+   "w": "or",
+   "start": 5.66,
+   "end": 5.8
+  },
+  {
+   "w": "Onsen",
+   "start": 5.8,
+   "end": 6.16
+  },
+  {
+   "w": "stay",
+   "start": 6.16,
+   "end": 6.46
+  },
+  {
+   "w": "here.",
+   "start": 6.46,
+   "end": 6.72
+  },
+  {
+   "w": "They",
+   "start": 6.96,
+   "end": 6.96
+  },
+  {
+   "w": "are",
+   "start": 6.96,
+   "end": 7.08
+  },
+  {
+   "w": "unlike",
+   "start": 7.08,
+   "end": 7.44
+  },
+  {
+   "w": "anything",
+   "start": 7.44,
+   "end": 7.74
+  },
+  {
+   "w": "we",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "w": "have",
+   "start": 7.96,
+   "end": 8.22
+  },
+  {
+   "w": "in",
+   "start": 8.22,
+   "end": 8.44
+  },
+  {
+   "w": "the",
+   "start": 8.44,
+   "end": 8.54
+  },
+  {
+   "w": "U",
+   "start": 8.54,
+   "end": 8.6
+  },
+  {
+   "w": ".S.,",
+   "start": 8.6,
+   "end": 8.98
+  },
+  {
+   "w": "unlike",
+   "start": 8.98,
+   "end": 9.22
+  },
+  {
+   "w": "even",
+   "start": 9.22,
+   "end": 9.54
+  },
+  {
+   "w": "a",
+   "start": 9.54,
+   "end": 9.64
+  },
+  {
+   "w": "lot",
+   "start": 9.64,
+   "end": 9.78
+  },
+  {
+   "w": "of",
+   "start": 9.78,
+   "end": 9.86
+  },
+  {
+   "w": "things",
+   "start": 9.86,
+   "end": 9.98
+  },
+  {
+   "w": "you",
+   "start": 9.98,
+   "end": 10.12
+  },
+  {
+   "w": "may",
+   "start": 10.12,
+   "end": 10.24
+  },
+  {
+   "w": "find",
+   "start": 10.24,
+   "end": 10.5
+  },
+  {
+   "w": "in",
+   "start": 10.5,
+   "end": 10.66
+  },
+  {
+   "w": "Europe.",
+   "start": 10.66,
+   "end": 10.9
+  },
+  {
+   "w": "It's",
+   "start": 11.38,
+   "end": 11.58
+  },
+  {
+   "w": "one",
+   "start": 11.58,
+   "end": 11.8
+  },
+  {
+   "w": "of",
+   "start": 11.8,
+   "end": 11.92
+  }
+ ],
+ "chunks": [
+  {
+   "text": "The second thing I'd",
+   "start": 0.0,
+   "end": 0.78
+  },
+  {
+   "text": "suggest and sort of",
+   "start": 0.78,
+   "end": 1.9
+  },
+  {
+   "text": "relate to those two",
+   "start": 1.9,
+   "end": 2.7
+  },
+  {
+   "text": "is do at least",
+   "start": 2.7,
+   "end": 4.48
+  },
+  {
+   "text": "one night in a",
+   "start": 4.48,
+   "end": 5.28
+  },
+  {
+   "text": "Ryokan or Onsen stay",
+   "start": 5.28,
+   "end": 6.46
+  },
+  {
+   "text": "here.",
+   "start": 6.46,
+   "end": 6.72
+  },
+  {
+   "text": "They are unlike anything",
+   "start": 6.96,
+   "end": 7.74
+  },
+  {
+   "text": "we have in the",
+   "start": 7.74,
+   "end": 8.54
+  },
+  {
+   "text": "U .S.,",
+   "start": 8.54,
+   "end": 8.98
+  },
+  {
+   "text": "unlike even a lot",
+   "start": 8.98,
+   "end": 9.78
+  },
+  {
+   "text": "of things you may",
+   "start": 9.78,
+   "end": 10.24
+  },
+  {
+   "text": "find in Europe.",
+   "start": 10.24,
+   "end": 10.9
+  },
+  {
+   "text": "It's one of",
+   "start": 11.38,
+   "end": 11.92
+  }
+ ]
+}

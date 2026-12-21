@@ -1,29 +1,65 @@
 #!/usr/bin/env python3
 """Talking-head Reel: cut list + word timings -> studio props.
-Usage: build_props.py spec.json > props.json
+Usage: build_props.py spec.json > props.json   (run from studio/)
 spec = {
-  "src": "clips/x.mp4", "words": "/path/words.json",
-  "cuts": [[src_start, src_end], ...],         # seconds in the proxy, in order
-  "hook": {"text": "...", "red": ["TOKYO"], "until_cut": 0},  # hook card over cut N; no captions under it
-  "red": ["NEW", "YORK"], "max_words": 4,
-  "punch": 1.08,                                # alternate zoom on jump cuts
-  "captionY": 1450, "hookY": 380, "endCard": {...}, "fix": {"touristed": "touristed"}
+  "sources": {"a": {"src": "clips/x.mp4", "words": "reels-src/x.words.json"}, ...},
+  "cuts": [["a", start, end], ...],          # seconds in that proxy, in order
+  "hook": {"text": "...", "red": ["TOKYO."], "until_cut": 0},  # hook over cuts 0..N, no captions under it
+  "red": ["NEW", "YORK."], "max_words": 4, "punch": 1.08,
+  "captionY": 1450, "hookY": 1250, "endCard": {...}, "fix": {"Ryokan": "ryokan"},
+  "snap": true                               # move cut points to real silence (default on)
 }
-Captions are built from the spoken words inside each cut, so on-screen text stays word for word."""
-import json, sys
+Whisper word times run short at word ends, so every cut is snapped: the end moves forward to
+the first 60 ms of quiet (up to 0.35 s), the start moves back to the last quiet before speech
+(up to 0.25 s). Captions come from the spoken words inside each cut, so text stays word for word."""
+import json, os, subprocess, sys
+import numpy as np
+
 spec = json.load(open(sys.argv[1]))
-words = json.load(open(spec['words']))['words']
-fix = spec.get('fix', {})
-maxw = spec.get('max_words', 4)
+root = os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[1])))  # repo root
+fix, maxw = spec.get('fix', {}), spec.get('max_words', 4)
+SR, HOP = 16000, 0.01
+
+def load(src):
+    pcm = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join('public', src), '-ac', '1',
+                          '-ar', str(SR), '-f', 's16le', '-'], check=True, capture_output=True).stdout
+    x = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+    n = int(HOP * SR); k = len(x) // n
+    rms = np.sqrt((x[:k * n].reshape(k, n) ** 2).mean(1) + 1e-12)
+    db = 20 * np.log10(rms)
+    return db, np.percentile(db, 90) - 30   # quiet = 30 dB under speech level
+
+srcs = {}
+for key, v in spec['sources'].items():
+    db, th = load(v['src'])
+    words = json.load(open(os.path.join(root, v['words'])))['words']
+    srcs[key] = dict(v, db=db, th=th, words=words)
+
+def snap_end(s, t):
+    db, th = s['db'], s['th']; i = int(t / HOP); lim = i + int(0.35 / HOP)
+    while i < min(lim, len(db) - 6):
+        if (db[i:i + 6] < th).all(): return i * HOP + 0.03
+        i += 1
+    return t + 0.12
+
+def snap_start(s, t):
+    db, th = s['db'], s['th']; i = int(t / HOP); lim = max(0, i - int(0.25 / HOP))
+    while i > lim:
+        if (db[i - 4:i] < th).all(): return max(0, i * HOP - 0.03)
+        i -= 1
+    return max(0, t - 0.08)
+
 clips, caps, at = [], [], 0.0
 hook = spec.get('hook')
-for i, (s, e) in enumerate(spec['cuts']):
+for i, (key, s0, e0) in enumerate(spec['cuts']):
+    S = srcs[key]
+    s, e = (snap_start(S, s0), snap_end(S, e0)) if spec.get('snap', True) else (s0, e0)
     dur = round(e - s, 3)
-    clips.append({'src': spec['src'], 'at': round(at, 3), 'dur': dur, 'start': s,
-                  'zoom': spec.get('punch', 1.08) if i % 2 else 1.0})
+    clips.append({'src': S['src'], 'at': round(at, 3), 'dur': dur, 'start': round(s, 3),
+                  'zoom': spec.get('punch', 1.08) if i % 2 else 1.0, 'fade': 2})
     if hook and i <= hook.get('until_cut', 0):
         at += dur; continue
-    ws = [w for w in words if w['start'] >= s - 0.05 and w['end'] <= e + 0.05]
+    ws = [w for w in S['words'] if w['start'] >= s0 - 0.05 and w['start'] < e0]
     cur = []
     for j, w in enumerate(ws):
         cur.append(w)
@@ -38,8 +74,8 @@ for i, (s, e) in enumerate(spec['cuts']):
             cur = []
     at += dur
 if hook:
-    end = sum(e - s for s, e in spec['cuts'][:hook.get('until_cut', 0) + 1])
+    end = sum(c['dur'] for c in clips[:hook.get('until_cut', 0) + 1])
     caps.insert(0, {'text': hook['text'], 'start': 0, 'end': round(end, 3), 'red': hook.get('red', []), 'style': 'hook'})
-props = {'clips': clips, 'captions': caps, 'captionY': spec.get('captionY', 1450), 'hookY': spec.get('hookY', 380)}
+props = {'clips': clips, 'captions': caps, 'captionY': spec.get('captionY', 1450), 'hookY': spec.get('hookY', 1250)}
 if spec.get('endCard'): props['endCard'] = spec['endCard']
 json.dump(props, sys.stdout, indent=1, ensure_ascii=False)

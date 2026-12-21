@@ -48,7 +48,13 @@ const VideoClip: React.FC<{c: Clip}> = ({c}) => {
       <OffthreadVideo
         src={staticFile(c.src)}
         trimBefore={Math.round((c.start ?? 0) * fps)}
-        volume={c.volume ?? 1}
+        volume={(f) => {
+          const v = c.volume ?? 1;
+          const n = c.fade ?? 0;
+          if (!n) return v;
+          const last = Math.round(c.dur * fps) - 1;
+          return v * Math.min(1, f / n, (last - f) / n);
+        }}
         style={{width: '100%', height: '100%', objectFit: 'cover',
           objectPosition: `50% ${(c.focusY ?? 0.5) * 100}%`,
           transform: `scale(${c.zoom ?? 1})`}}

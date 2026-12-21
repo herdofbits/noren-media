@@ -9,7 +9,7 @@ Inputs: the MP4, its spec or props, the caption. Run `scripts/qa.sh <file>`; loo
 
 ## Hard fails (any one means FIX; two or more means KILL)
 1. Too long: 15 s or more if meant for trending audio; over 20 s otherwise.
-2. Any whiteout frame, black flash, frozen frame or audio pop at a cut.
+2. Any whiteout frame, black flash, frozen frame or audio pop at a cut, or loudness quieter than -16 LUFS.
 3. On-screen text that differs from what Phil says (talking head). Hook text must be a line he speaks.
 4. Text over his eyes or mouth, outside the safe area (bottom 380 px, right 150 px), or unreadable on its background.
 5. Copy breaks: curated, bucket list, elevate, unforgettable, seamless, wanderlust, off the beaten path, once in a lifetime; emoji; em-dash; "ski" alone where it shuts out snowboarders; "Epic" in a name; region names where "Japan" works; price at the top of the funnel; a date in the hook that will go stale.
