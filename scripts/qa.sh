@@ -2,7 +2,7 @@
 # QA a finished Reel. Prints duration, whiteout and black frames, loudness, and writes a contact sheet.
 # Usage: qa.sh <reel.mp4> [max_seconds, default 20] [sheet.jpg]
 set -uo pipefail
-F="$1"; MAX="${2:-20}"; SHEET="${3:-${F%.mp4}-sheet.jpg}"
+F="$1"; MAX="${2:-20}"; SHEET="${3:-/tmp/$(basename "${F%.mp4}")-sheet.jpg}"
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
 echo "duration: $D s (max $MAX)"; awk "BEGIN{exit !($D>=$MAX)}" && echo "FAIL: too long"
 Y=$(mktemp)

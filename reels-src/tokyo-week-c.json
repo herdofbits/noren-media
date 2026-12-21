@@ -39,11 +39,11 @@
   [
    "a",
    12.47,
-   14.2
+   14.15
   ],
   [
    "a",
-   14.88,
+   14.82,
    15.21
   ],
   [
@@ -88,7 +88,7 @@
  "endCard": {
   "text": "Send this to your Tokyo-only friend.",
   "sub": "@PHIL_MCMAN",
-  "dur": 1.0
+  "dur": 1.6
  },
  "snap": false,
  "broll": [
@@ -118,7 +118,8 @@
    "start": 1.0,
    "cut": 8,
    "offset": 0,
-   "dur": 1.7
+   "dur": 1.7,
+   "boxCaptions": true
   },
   {
    "src": "clips/woods-onsen.mp4",

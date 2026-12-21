@@ -100,6 +100,12 @@ for b in spec.get('broll', []):
     bd_f = round(b['dur'] * FPS)
     clips.append({'src': b['src'], 'at': bat_f / FPS, 'dur': bd_f / FPS, 'start': b.get('start', 0),
                   'volume': 0, 'zoom': b.get('zoom', 1.0)})
+for b in spec.get('broll', []):
+    if b.get('boxCaptions'):
+        a0 = cut_at[b['cut']] + b.get('offset', 0); a1 = a0 + b['dur']
+        for c in caps:
+            if c.get('style') != 'hook' and c['start'] < a1 - 0.05 and c['end'] > a0 + 0.05:
+                c['box'] = True
 props = {'clips': clips, 'captions': caps, 'captionY': spec.get('captionY', 1450), 'hookY': spec.get('hookY', 1250)}
 if spec.get('endCard'): props['endCard'] = spec['endCard']
 json.dump(props, sys.stdout, indent=1, ensure_ascii=False)

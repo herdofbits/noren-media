@@ -30,6 +30,7 @@ export const CaptionLine: React.FC<{c: Caption; y?: number; hookY?: number}> = (
           lineHeight: 1.12,
           letterSpacing: 0.5,
           transform: `scale(${scale})`,
+          ...(c.box ? {backgroundColor: 'rgba(23,38,59,0.6)', borderRadius: 18, padding: '10px 28px', width: 'max-content', left: '50%', translate: '-50% 0', maxWidth: W - 60 - SAFE_RIGHT} : {}),
           transformOrigin: 'center center',
         }}
       >

@@ -19,6 +19,7 @@ export type Caption = {
   end: number;            // seconds
   red?: string[];         // words drawn in red with a white stroke (EPIC, FREE)
   style?: 'caption' | 'hook';
+  box?: boolean;          // navy box behind the text, for pale backgrounds
 };
 export type Audio = {src: string; at?: number; start?: number; volume?: number};
 export type EndCard = {text: string; sub?: string; dur: number};
