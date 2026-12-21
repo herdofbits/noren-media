@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# QA a finished Reel. Prints duration, whiteout and black frames, loudness, and writes a contact sheet.
+# Usage: qa.sh <reel.mp4> [max_seconds, default 20] [sheet.jpg]
+set -uo pipefail
+F="$1"; MAX="${2:-20}"; SHEET="${3:-${F%.mp4}-sheet.jpg}"
+D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
+echo "duration: $D s (max $MAX)"; awk "BEGIN{exit !($D>=$MAX)}" && echo "FAIL: too long"
+W=$(ffmpeg -v error -i "$F" -vf "signalstats,metadata=print:key=lavfi.signalstats.YAVG" -f null - 2>&1 | grep -o 'YAVG=[0-9.]*' | awk -F= '$2>222{n++} $2<16{b++} END{print n+0, b+0}')
+echo "whiteout frames (YAVG>222): ${W% *}   black frames (YAVG<16): ${W#* }"
+[ "${W% *}" -gt 0 ] && echo "FAIL: whiteout frames"
+L=$(ffmpeg -v error -i "$F" -af ebur128 -f null - 2>&1 | grep -E "^\s+I:" | tail -1 | awk '{print $2}')
+[ -n "$L" ] && echo "integrated loudness: ${L} LUFS (target about -14)"
+N=8; ffmpeg -v error -y -i "$F" -vf "fps=$N/$D,scale=270:-1,tile=${N}x1" -frames:v 1 "$SHEET" && echo "sheet: $SHEET"

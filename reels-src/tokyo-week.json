@@ -1,0 +1,11 @@
+{
+  "src": "clips/fuji-tokyo.mp4",
+  "words": "reels-src/tokyo-week.words.json",
+  "cuts": [[3.30, 5.98], [6.78, 7.50], [8.16, 10.94], [12.20, 15.74], [18.28, 19.98]],
+  "hook": {"text": "Do not spend the whole week in Tokyo.", "red": ["TOKYO"], "until_cut": 0},
+  "red": ["NEW", "YORK."],
+  "max_words": 4,
+  "captionY": 1450,
+  "hookY": 1350,
+  "endCard": {"text": "Send this to your Tokyo-only friend.", "sub": "@PHIL_MCMAN", "dur": 1.6}
+}
