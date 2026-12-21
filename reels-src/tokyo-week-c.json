@@ -23,11 +23,12 @@
   [
    "a",
    8.12,
-   9.27,
+   9.31,
    {
     "drop": [
      "that"
-    ]
+    ],
+    "fadeOut": 1
    }
   ],
   [
@@ -53,13 +54,17 @@
   [
    "a",
    18.24,
-   20.04
+   20.04,
+   {
+    "fadeOut": 1
+   }
   ],
   [
    "b",
-   3.96,
+   3.9,
    8.97,
    {
+    "fadeIn": 1,
     "fadeOut": 6
    }
   ]
@@ -120,15 +125,15 @@
    "start": 1.0,
    "cut": 8,
    "offset": 0,
-   "dur": 1.7,
+   "dur": 1.26,
    "boxCaptions": true
   },
   {
    "src": "clips/woods-onsen.mp4",
    "start": 2.0,
    "cut": 8,
-   "offset": 1.7,
-   "dur": 2.08,
+   "offset": 1.26,
+   "dur": 2.58,
    "boxCaptions": true
   }
  ]
