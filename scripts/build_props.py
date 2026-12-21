@@ -3,7 +3,7 @@
 Usage: build_props.py spec.json > props.json   (run from studio/)
 spec = {
   "sources": {"a": {"src": "clips/x.mp4", "words": "reels-src/x.words.json"}, ...},
-  "cuts": [["a", start, end], ...],          # seconds in that proxy, in order
+  "cuts": [["a", start, end, {"fadeOut": 1}], ...],  # seconds in that proxy, in order; optional per-cut fades (frames)
   "hook": {"text": "...", "red": ["TOKYO."], "until_cut": 0},  # hook over cuts 0..N, no captions under it
   "red": ["NEW", "YORK."], "max_words": 4, "punch": 1.08,
   "captionY": 1450, "hookY": 1250, "endCard": {...}, "fix": {"Ryokan": "ryokan"},
@@ -50,17 +50,24 @@ def snap_start(s, t):
         i -= 1
     return max(0, t - 0.08)
 
-clips, caps, at = [], [], 0.0
+FPS = 30
+clips, caps, at, at_f = [], [], 0.0, 0
 hook = spec.get('hook')
-for i, (key, s0, e0) in enumerate(spec['cuts']):
+for i, cut in enumerate(spec['cuts']):
+    key, s0, e0 = cut[:3]
+    opt = cut[3] if len(cut) > 3 else {}
     S = srcs[key]
     s, e = (snap_start(S, s0), snap_end(S, e0)) if spec.get('snap', True) else (s0, e0)
-    dur = round(e - s, 3)
-    clips.append({'src': S['src'], 'at': round(at, 3), 'dur': dur, 'start': round(s, 3),
-                  'zoom': spec.get('punch', 1.08) if i % 2 else 1.0, 'fade': 2})
+    # Whole frames, placed back to back, so no gap or overlap frame can appear at a cut.
+    dur_f = max(1, round((e - s) * FPS))
+    dur = dur_f / FPS; at = at_f / FPS
+    clips.append({'src': S['src'], 'at': at, 'dur': dur, 'start': round(s, 3),
+                  'zoom': spec.get('punch', 1.08) if i % 2 else 1.0,
+                  'fadeIn': opt.get('fadeIn', 2), 'fadeOut': opt.get('fadeOut', 2)})
     if hook and i <= hook.get('until_cut', 0):
-        at += dur; continue
-    ws = [w for w in S['words'] if s0 - 0.02 <= (w['start'] + w['end']) / 2 <= e0]  # word midpoint inside the cut
+        at_f += dur_f; continue
+    ws = [w for w in S['words'] if s0 - 0.02 <= (w['start'] + w['end']) / 2 <= e0
+          and w['w'] not in opt.get('drop', [])]  # word midpoint inside the cut; opt drop removes stray edge words
     cur = []
     for j, w in enumerate(ws):
         cur.append(w)
@@ -73,7 +80,7 @@ for i, (key, s0, e0) in enumerate(spec['cuts']):
             en = at + min(dur, (nxt['start'] if nxt else e) - s)
             caps.append({'text': text, 'start': round(st, 3), 'end': round(en, 3), 'red': spec.get('red', [])})
             cur = []
-    at += dur
+    at_f += dur_f
 if hook:
     end = sum(c['dur'] for c in clips[:hook.get('until_cut', 0) + 1])
     caps.insert(0, {'text': hook['text'], 'start': 0, 'end': round(end, 3), 'red': hook.get('red', []), 'style': 'hook'})

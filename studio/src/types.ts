@@ -5,7 +5,8 @@ export type Clip = {
   dur: number;            // seconds it stays on screen
   start?: number;         // seconds into the source (video only)
   volume?: number;        // 0 mutes (default 1 for video)
-  fade?: number;          // audio fade in and out at each end, in frames (2 = 67 ms) to kill clicks
+  fadeIn?: number;        // audio fade at the start, in frames (2 = 67 ms) to kill clicks
+  fadeOut?: number;       // audio fade at the end, in frames; use 0 or 1 when a word runs into the cut
   zoom?: number;          // static scale, e.g. 1.06 to crop a watermark
   panFrom?: [number, number]; // image Ken Burns: x,y offset at start (px)
   panTo?: [number, number];   // x,y offset at end (px)

@@ -50,10 +50,12 @@ const VideoClip: React.FC<{c: Clip}> = ({c}) => {
         trimBefore={Math.round((c.start ?? 0) * fps)}
         volume={(f) => {
           const v = c.volume ?? 1;
-          const n = c.fade ?? 0;
-          if (!n) return v;
+          const a = c.fadeIn ?? 0;
+          const b = c.fadeOut ?? 0;
           const last = Math.round(c.dur * fps) - 1;
-          return v * Math.min(1, f / n, (last - f) / n);
+          const inG = a ? Math.min(1, f / a) : 1;
+          const outG = b ? Math.min(1, (last - f) / b) : 1;
+          return v * Math.max(0, Math.min(inG, outG));
         }}
         style={{width: '100%', height: '100%', objectFit: 'cover',
           objectPosition: `50% ${(c.focusY ?? 0.5) * 100}%`,

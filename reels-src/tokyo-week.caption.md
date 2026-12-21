@@ -5,7 +5,7 @@ Source: Fuji take PXL_20261119_073216639.mp4 (Drive 1fJDtCF6IRFwmcn3wpM_ZN3QU6l4
 Caption:
 7 years of Japan and this is the mistake I see most: a whole week in Tokyo.
 
-Ginza feels like New York now. Get out. One night by Fuji, one night in a ryokan, one city you've never heard of. That's the trip.
+Ginza feels like New York now. Get out. Explore. Find other cities. Do at least one night in a ryokan. That is the trip.
 
 Send this to your Tokyo-only friend.
 
