@@ -12,6 +12,6 @@ Send this to your Tokyo-only friend.
 #japantravel #tokyo #japantrip #traveltips
 
 Location: Lake Kawaguchi
-Alt text: Phil talking to camera on a lakeside balcony with Mt Fuji behind him, saying not to spend a whole week in Tokyo because neighborhoods like Ginza now feel like New York, and to get out and do at least one night in a ryokan or onsen stay.
+Alt text: Phil talking to camera on a lakeside balcony with Mt Fuji behind him, saying not to spend a whole week in Tokyo because neighborhoods like Ginza now feel like New York, and to get out, explore other cities and do at least one night in a ryokan or onsen stay, unlike anything in the U.S.
 Cover: 0.5 s (hook on screen)
 Audio: Phil's voice; add a trending sound low under it in the app.

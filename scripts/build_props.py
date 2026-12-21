@@ -73,7 +73,7 @@ for i, cut in enumerate(spec['cuts']):
         cur.append(w)
         nxt = ws[j + 1] if j + 1 < len(ws) else None
         if w['w'][-1:] in '.,?!' or len(cur) >= maxw or nxt is None or nxt['start'] - w['end'] > 0.35:
-            text = ' '.join(fix.get(x['w'], x['w']) for x in cur)
+            text = ' '.join(t for t in (fix.get(x['w'], x['w']) for x in cur) if t)
             if not caps or caps[-1]['text'][-1:] in '.?!':
                 text = text[:1].upper() + text[1:]
             st = at + max(0, cur[0]['start'] - s)
@@ -81,6 +81,14 @@ for i, cut in enumerate(spec['cuts']):
             caps.append({'text': text, 'start': round(st, 3), 'end': round(en, 3), 'red': spec.get('red', [])})
             cur = []
     at_f += dur_f
+# Merge one-word fragments split by a cut into the next line ("of" + "tourists.").
+m = []
+for c in caps:
+    if m and len(m[-1]['text'].split()) == 1 and m[-1]['text'][-1:] not in '.?!,' and c['start'] - m[-1]['end'] < 0.1:
+        m[-1] = dict(m[-1], text=m[-1]['text'] + ' ' + c['text'], end=c['end'])
+    else:
+        m.append(c)
+caps = m
 if hook:
     end = sum(c['dur'] for c in clips[:hook.get('until_cut', 0) + 1])
     caps.insert(0, {'text': hook['text'], 'start': 0, 'end': round(end, 3), 'red': hook.get('red', []), 'style': 'hook'})
