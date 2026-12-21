@@ -39,7 +39,7 @@
   [
    "a",
    12.47,
-   14.89
+   15.12
   ],
   [
    "a",
@@ -70,11 +70,11 @@
  },
  "max_words": 4,
  "captionY": 1450,
- "hookY": 1330,
+ "hookY": 1310,
  "endCard": {
   "text": "Send this to your Tokyo-only friend.",
   "sub": "@PHIL_MCMAN",
-  "dur": 1.6
+  "dur": 1.0
  },
  "snap": false
 }
