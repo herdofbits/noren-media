@@ -17,3 +17,5 @@ Cover: 0.5 s (hook on screen)
 Audio: Phil's voice; add a trending sound low under it in the app.
 
 Cutaways: Rusutsu powder POV under 'And they drive 45 minutes', a RUSUTSU title over 0.7 s of the run's own snow sound (the spoken name was mispronounced), then the powder POV (Feb 13, PXL_20260213_010528031 at 16.2 s and 12.6 s) under 'won number one mountain in Japan in 2025'.
+
+Grade: the Rusutsu powder proxy has contrast +15%, slightly darker and cooler (eq contrast 1.15, brightness -0.04; colorbalance bs 0.04, bm 0.02) so the snow texture reads.
