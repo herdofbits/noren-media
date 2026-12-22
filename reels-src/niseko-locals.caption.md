@@ -12,10 +12,10 @@ Send this to your crew.
 #japantravel #hokkaido #japow #powder
 
 Location: Rusutsu Resort
-Alt text: Phil talking to camera on a lakeside balcony with Mt Fuji behind him, saying Niseko is overcrowded, with lines even at dinner and the convenience store. Cutaways show a first-person run through untracked Rusutsu powder, with the word Rusutsu on screen.
+Alt text: Phil talking to camera on a lakeside balcony with Mt Fuji behind him, saying Niseko is overcrowded, with lines even at dinner and the convenience store. Cutaways show a first-person run through untracked Rusutsu powder.
 Cover: 0.5 s (hook on screen)
 Audio: Phil's voice; add a trending sound low under it in the app.
 
-Cutaways: Rusutsu powder POV under 'And they drive 45 minutes', a RUSUTSU title over 0.7 s of the run's own snow sound (the spoken name was mispronounced), then the powder POV (Feb 13, PXL_20260213_010528031 at 16.2 s and 12.6 s) under 'won number one mountain in Japan in 2025'.
+Cutaways: Rusutsu powder POV under 'And they drive 45 minutes' (Phil's spoken 'to go to Rusutsu' restored 2026-12-22; it was fine, the transcriber misheard it), then the powder POV (Feb 13, PXL_20260213_010528031 at 16.2 s and 12.6 s) under 'won number one mountain in Japan in 2025'.
 
 Grade: the Rusutsu powder proxy has contrast +15%, slightly darker and cooler (eq contrast 1.15, brightness -0.04; colorbalance bs 0.04, bm 0.02) so the snow texture reads.

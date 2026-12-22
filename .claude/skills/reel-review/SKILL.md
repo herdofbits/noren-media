@@ -30,6 +30,7 @@ The mechanics are checked for free before you see the Reel: `scripts/qa.sh` (len
 
 SHIP: no hard fails and 11+ of 14 with Stop at 2. FIX: 8 to 10 or one hard fail. KILL: under 8 or Stop at 0.
 Only call a fix for something a viewer would notice on a phone.
+Never judge Phil's pronunciation from a transcript. Transcribers mangle Japanese names ("Rusutsu" came back as "resuzu"), and you can't hear the audio. If you suspect a word, say so as a question for Phil, not a fix.
 
 ## Output
 ```

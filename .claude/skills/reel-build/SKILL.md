@@ -32,6 +32,7 @@ Talking head: write `reels-src/<slug>.json` for `scripts/build_props.py` (see th
 - Whisper word times can be off by up to 0.3 s. Set every cut point from the audio itself (20 ms RMS around the boundary), not from the words file. Outdoor takes (lake, wind) defeat the auto-snap: set `"snap": false` and hand-set cuts. When a word runs straight into the next one, end the cut in the shallow dip and use `{"fadeOut": 0}`; drop a stray edge word from the captions with `{"drop": ["that"]}`.
 - Cutaways: add `broll` entries to the spec (`cut`, `offset`, `dur`, `src`, `start`). Use `"dur": "rest"` for the last cutaway in a cut so it covers to the frame. `boxCaptions: true` on any pale or busy shot. Cutaways must show the place the words name; never put one place's footage under another place's name.
 - End the last spoken cut with `{"fadeOut": 6}` so the voice doesn't drop to silence at the end card.
+- Japanese names end on a soft vowel (Ru-su-tsu, ryo-kan) that sits 10 to 15 dB under the rest of the word. Find the true end in the audio before cutting, or you clip the last syllable.
 - The caption may say more than the video, but it must not promise something the video doesn't say.
 - B-roll or photo Reels: write the props JSON directly (`studio/src/types.ts`): clips with `at`/`dur`, `type: image` with `panFrom`/`panTo` for photos, captions at the default `captionY` 1100, `hookY` 720.
 ```

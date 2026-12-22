@@ -49,15 +49,7 @@
   [
    "a",
    36.44,
-   37.7
-  ],
-  [
-   "p",
-   2.86,
-   3.56,
-   {
-    "volume": 0.5
-   }
+   38.66
   ],
   [
    "a",
@@ -85,7 +77,9 @@
   ],
   "until_cut": 1
  },
- "red": [],
+ "red": [
+  "RUSUTSU."
+ ],
  "fix": {
   "15": "15-minute",
   "-minute": "",
@@ -95,7 +89,8 @@
   "From": "from",
   "Niseko": "Niseko.",
   "it": "it.",
-  "in\u00a02025": "in\u00a02025."
+  "in\u00a02025": "in\u00a02025.",
+  "resuzu.": "Rusutsu."
  },
  "max_words": 4,
  "captionY": 1450,
@@ -117,17 +112,11 @@
   },
   {
    "src": "clips/rusutsu-powder.mp4",
-   "start": 3.56,
-   "cut": 8,
+   "start": 3.82,
+   "cut": 7,
    "offset": 0,
    "dur": "rest",
    "boxCaptions": true
-  }
- ],
- "titles": [
-  {
-   "text": "RUSUTSU.",
-   "cut": 7
   }
  ]
 }
