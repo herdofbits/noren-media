@@ -41,7 +41,7 @@ m = WhisperModel(os.environ.get('WHISPER_MODEL', 'small.en'), device='cpu', comp
 segs, _ = m.transcribe(x, word_timestamps=True, vad_filter=False, beam_size=5)
 heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
 norm = lambda t: [re.sub(r"[^a-z0-9']", '', w.lower()) for w in re.split(r'[\s-]+', t) if re.sub(r"[^a-z0-9']", '', w.lower())]
-shown = ' '.join(c['text'] for c in props['captions'] if c.get('style') != 'hook')
+shown = ' '.join(c['text'] for c in props['captions'] if c.get('style') not in ('hook', 'title'))  # titles aren't speech
 hook = next((c['text'] for c in props['captions'] if c.get('style') == 'hook'), '')
 want, got = norm(hook + ' ' + shown), norm(' '.join(w for w, _, _ in heard))
 sm = difflib.SequenceMatcher(a=want, b=got, autojunk=False)
@@ -76,7 +76,9 @@ for i, s in enumerate(silent):
 if not [f for f in fails if 'cut at' in f or 'dropout' in f]: ok(f'{len(aroll) - 1} spoken cuts clean (no chopped words, clicks or dropouts)')
 
 # 3. dead air
-gaps = [(a[2], b[1]) for a, b in zip(heard, heard[1:]) if b[1] - a[2] > 0.4 and b[1] < body_end]
+titles = [(c['start'], c['end']) for c in props['captions'] if c.get('style') == 'title']
+gaps = [(a[2], b[1]) for a, b in zip(heard, heard[1:]) if b[1] - a[2] > 0.4 and b[1] < body_end
+        and not any(t0 - 0.3 <= a[2] and b[1] <= t1 + 0.6 for t0, t1 in titles)]  # a title card is a planned beat
 for g in gaps: bad(f'dead air {g[1] - g[0]:.2f}s at {g[0]:.2f}s')
 if not gaps: ok('no gaps over 0.4 s between words')
 

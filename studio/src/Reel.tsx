@@ -75,7 +75,7 @@ const EndCardView: React.FC<{text: string; sub?: string}> = ({text, sub}) => (
   </AbsoluteFill>
 );
 
-export const Reel: React.FC<ReelProps> = ({clips, captions, audio, endCard, captionY, hookY}) => {
+export const Reel: React.FC<ReelProps> = ({clips, captions, audio, endCard, captionY, hookY, titleY}) => {
   useFonts();
   const {fps} = useVideoConfig();
   const f = (s: number) => Math.round(s * fps);
@@ -94,7 +94,7 @@ export const Reel: React.FC<ReelProps> = ({clips, captions, audio, endCard, capt
       ))}
       {captions.map((c, i) => (
         <Sequence key={`t${i}`} from={f(c.start)} durationInFrames={Math.max(1, f(c.end) - f(c.start))}>
-          <CaptionLine c={c} y={captionY} hookY={hookY} />
+          <CaptionLine c={c} y={captionY} hookY={hookY} titleY={titleY} />
         </Sequence>
       ))}
       {endCard ? (

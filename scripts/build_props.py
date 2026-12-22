@@ -63,7 +63,8 @@ for i, cut in enumerate(spec['cuts']):
     dur = dur_f / FPS; at = at_f / FPS
     clips.append({'src': S['src'], 'at': at, 'dur': dur, 'start': round(s, 3),
                   'zoom': spec.get('punch', 1.08) if i % 2 else 1.0,
-                  'fadeIn': opt.get('fadeIn', 0), 'fadeOut': opt.get('fadeOut', 0)})  # hard cuts keep the room tone continuous; add a 1-frame fade only if a cut clicks
+                  'fadeIn': opt.get('fadeIn', 0), 'fadeOut': opt.get('fadeOut', 0),
+                  **({'volume': opt['volume']} if 'volume' in opt else {})})  # hard cuts keep the room tone continuous; add a 1-frame fade only if a cut clicks
     if hook and i <= hook.get('until_cut', 0):
         at_f += dur_f; continue
     ws = [w for w in S['words'] if s0 - 0.02 <= (w['start'] + w['end']) / 2 <= e0
@@ -84,6 +85,7 @@ for i, cut in enumerate(spec['cuts']):
 # Merge one-word fragments split by a cut into the next line ("of" + "tourists.").
 m = []
 for c in caps:
+    if c.get('style') == 'title': m.append(c); continue
     lone_prev = m and len(m[-1]['text'].split()) == 1 and m[-1]['text'][-1:] not in '.?!,'
     lone_next = m and len(c['text'].split()) == 1 and m[-1]['text'][-1:] not in '.?!,' and len(m[-1]['text'].split()) < 6
     if (lone_prev or lone_next) and c.get('style') != 'hook' and c['start'] - m[-1]['end'] < 0.1:
@@ -106,13 +108,18 @@ for b in spec.get('broll', []):
         bd_f = round(b['dur'] * FPS)
     clips.append({'src': b['src'], 'at': bat_f / FPS, 'dur': bd_f / FPS, 'start': b.get('start', 0),
                   'volume': 0, 'zoom': b.get('zoom', 1.0)})
+# Title cards: on-screen words that aren't speech (a place name over a cutaway), shown over a whole cut.
+for t in spec.get('titles', []):
+    caps.append({'text': t['text'], 'start': cut_at[t['cut']], 'end': cut_at[t['cut']] + cut_dur[t['cut']],
+                 'red': t.get('red', [t['text'].upper()]), 'style': 'title', 'box': t.get('box', True)})
 for b in spec.get('broll', []):
     if b.get('boxCaptions'):
         a0 = cut_at[b['cut']] + b.get('offset', 0)
         a1 = cut_at[b['cut']] + cut_dur[b['cut']] if b['dur'] == 'rest' else a0 + b['dur']
         for c in caps:
-            if c.get('style') != 'hook' and c['start'] < a1 - 0.05 and c['end'] > a0 + 0.05:
+            if c.get('style') not in ('hook', 'title') and c['start'] < a1 - 0.05 and c['end'] > a0 + 0.05:
                 c['box'] = True
-props = {'clips': clips, 'captions': caps, 'captionY': spec.get('captionY', 1450), 'hookY': spec.get('hookY', 1250)}
+if spec.get('titleY'): pass
+props = {'clips': clips, 'captions': caps, 'titleY': spec.get('titleY', 860), 'captionY': spec.get('captionY', 1450), 'hookY': spec.get('hookY', 1250)}
 if spec.get('endCard'): props['endCard'] = spec['endCard']
 json.dump(props, sys.stdout, indent=1, ensure_ascii=False)

@@ -18,7 +18,7 @@ export type Caption = {
   start: number;          // seconds
   end: number;            // seconds
   red?: string[];         // words drawn in red with a white stroke (EPIC, FREE)
-  style?: 'caption' | 'hook';
+  style?: 'caption' | 'hook' | 'title';  // title: on-screen words that aren't speech
   box?: boolean;          // navy box behind the text, for pale backgrounds
 };
 export type Audio = {src: string; at?: number; start?: number; volume?: number};
@@ -29,5 +29,6 @@ export type ReelProps = {
   audio?: Audio[];
   endCard?: EndCard;
   captionY?: number;      // centre of caption lines; 1100 for b-roll, about 1450 for talking head
+  titleY?: number;        // title card position (default 860)
   hookY?: number;         // hook card position; about 380 above a face, 720 on b-roll
 };
