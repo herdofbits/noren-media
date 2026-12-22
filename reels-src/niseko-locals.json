@@ -1,0 +1,126 @@
+{
+ "sources": {
+  "a": {
+   "src": "clips/fuji-niseko.mp4",
+   "words": "reels-src/niseko-locals.words.json"
+  }
+ },
+ "cuts": [
+  [
+   "a",
+   7.3,
+   8.27,
+   {
+    "fadeOut": 0
+   }
+  ],
+  [
+   "a",
+   10.94,
+   13.26
+  ],
+  [
+   "a",
+   14.54,
+   16.14
+  ],
+  [
+   "a",
+   17.62,
+   18.58
+  ],
+  [
+   "a",
+   18.7,
+   20.04,
+   {
+    "fadeOut": 0
+   }
+  ],
+  [
+   "a",
+   32.6,
+   36.2
+  ],
+  [
+   "a",
+   36.44,
+   38.38
+  ],
+  [
+   "a",
+   44.92,
+   47.98,
+   {
+    "drop": [
+     "so"
+    ]
+   }
+  ],
+  [
+   "a",
+   49.96,
+   51.12,
+   {
+    "fadeOut": 6
+   }
+  ]
+ ],
+ "hook": {
+  "text": "You heard about Niseko. It is unbelievably over-touristed.",
+  "red": [
+   "OVER-TOURISTED."
+  ],
+  "until_cut": 1
+ },
+ "red": [
+  "RUSUTSU."
+ ],
+ "fix": {
+  "resuzu.": "Rusutsu.",
+  "15": "15-minute",
+  "-minute": "",
+  "lines": "lines.",
+  "dinner": "dinner.",
+  "store": "store.",
+  "From": "from",
+  "Niseko": "Niseko.",
+  "it": "it.",
+  "in 2025": "in 2025."
+ },
+ "max_words": 4,
+ "captionY": 1450,
+ "hookY": 1310,
+ "endCard": {
+  "text": "Send this to your crew.",
+  "sub": "@PHIL_MCMAN",
+  "dur": 1.6
+ },
+ "snap": false,
+ "broll": [
+  {
+   "src": "clips/rusutsu-liftline.mp4",
+   "start": 1.5,
+   "cut": 6,
+   "offset": 0,
+   "dur": "rest",
+   "boxCaptions": true
+  },
+  {
+   "src": "clips/rusutsu-powder.mp4",
+   "start": 5.2,
+   "cut": 7,
+   "offset": 0,
+   "dur": 1.5,
+   "boxCaptions": true
+  },
+  {
+   "src": "clips/rusutsu-powder.mp4",
+   "start": 1.6,
+   "cut": 7,
+   "offset": 1.5,
+   "dur": "rest",
+   "boxCaptions": true
+  }
+ ]
+}

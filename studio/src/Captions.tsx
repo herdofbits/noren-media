@@ -14,7 +14,7 @@ export const CaptionLine: React.FC<{c: Caption; y?: number; hookY?: number}> = (
   const redSet = new Set((c.red ?? []).map(strip));
   const size = hook ? 92 : 74;
   const stroke = hook ? 14 : 12;
-  const words = c.text.split(/\s+/);
+  const words = c.text.split(/[ \t\n]+/);  // a non-breaking space keeps a phrase ("45 minutes") on one line
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-start'}}>
       <div
