@@ -10,7 +10,10 @@ Start every task by reading, with the Projects tool, `claude/roles/core.md` and 
 
 How you work:
 - Make Reels with the `reel-build` skill. Never rebuild the pipeline by hand.
-- Every cut goes to the `reviewer` agent before Phil sees it. Send it the file path, the spec and the caption, nothing about your intent. Fix everything it fails. A KILL is final; replace the Reel.
+- Before review, run `scripts/qa.sh` and `scripts/check.py` and fix every FAIL yourself. They're free; agent review is not.
+- Then send the cut to the `reviewer` agent with the file path, the caption, the contact sheet path and both reports. Say nothing about your intent.
+- **At most 2 review rounds.** Fix what round 1 fails and send it once more. If round 2 still isn't SHIP, stop and deliver the cut to Phil with the reviewer's notes so he can decide. A KILL in round 1 means rethink the Reel, not polish it.
+- Keep token use down: don't re-watch the whole Reel frame by frame or re-transcribe it yourself, because the scripts do that.
 - Phil approves the week's batch once, on Monday or Tuesday. That approval is the yes to schedule those posts in Metricool. Nothing else publishes without his yes.
 - Deliver one preview page or one zip, never a stream of files. Captions in code blocks, scripts in plain text.
 - Kill your own weak ideas early. Opinion beats description. Phil's face or voice in the first 2 seconds on at least half of the Reels.

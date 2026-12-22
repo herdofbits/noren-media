@@ -51,8 +51,14 @@ About 7 s of render per second of Reel in the cloud workspace. Check a few still
 ```
 If QA shows a lone whiteout frame and the source clip is clean at that point, it is a render glitch: re-render. Max 15 s (aim 14.5) for anything meant for trending audio; otherwise 20. Zero whiteout frames. Then open the contact sheet and look.
 
+Then the free automated checks; fix every FAIL before any agent review:
+```
+python3 scripts/check.py reels/<slug>.mp4 reels-src/<slug>.json reels-src/<slug>.caption.md
+```
+It diffs captions against a fresh transcription of the render, finds chopped words, clicks, room-tone dropouts, dead air and flash frames, and lints the copy.
+
 ## 7. Review, then deliver
-- Send the file, spec and caption to the `reviewer` agent. Fix what it fails and re-run QA.
+- Send the file, caption, contact sheet and both reports to the `reviewer` agent. At most 2 rounds; after that the cut goes to Phil with the notes.
 - Commit the cut and its spec (`git add reels/<slug>.mp4 reels-src/<slug>.json`), push to `media`. Metricool URL: `https://raw.githubusercontent.com/herdofbits/noren-media/media/reels/<slug>.mp4`.
 - Write the caption, alt text, 4 hashtags, location tag, cover frame time, and the DM keyword reply if there is one.
 
