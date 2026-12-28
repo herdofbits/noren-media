@@ -9,7 +9,7 @@ L=[(2.90,4.52,None),(4.76,5.62,[("Get out of the city.",4.86)]),
  (5.88,8.66,[("Everyone's going to",5.92),("Tokyo and Kyoto",6.68),("for the cherry blossoms.",7.44)]),
  (8.95,9.86,[("Get on a train.",9.0)]),(9.98,11.50,[("Go stay a night",10.0),("somewhere smaller.",10.50)]),
  (11.72,13.32,[("You'll see the same",11.76),("cherry blossoms,",12.36)]),(13.38,14.16,[("way fewer people,",13.44)]),
- (14.18,14.40,None),(14.46,15.56,[("and you'll",14.48),("actually relax.",14.76)])]
+ (14.18,14.40,None),(14.46,16.24,[("and you'll",14.48),("actually relax.",14.76)])]
 L=[l for l in L if l[1]-l[0]>.3]
 out=[];caps=[];at=[];n=0
 for a,b,c in L:
@@ -28,4 +28,5 @@ c3=at[2];h=1.6
 clips=[im('sp-pink',0,1.06,1.18),im('sp-city',1,1.08,1.12),vid('kyoto-c1',c3[0],h,.1),vid('kyoto-c2',c3[0]+h,round((c3[1]-h)*30)/30,2.55),
  vid('fuji-train',at[3][0],at[3][1],.25),im('sp-room',4,1.05,1.14),im('sp-deer',5,1.12,1.12,(40,0),(-40,0)),im('sp-avenue',6,1.05,1.12),im('sp-fuji',7,1.12,1.12,(-45,0),(45,0))]
 caps.insert(0,{'text':'Planning a trip to Japan this spring?','start':0,'end':at[0][1],'style':'hook','red':['SPRING?']})
-json.dump({'clips':clips,'captions':caps,'audio':[{'src':'clips/spring-voice.wav'}],'captionY':1100,'hookY':720,'endCard':{'text':'Send this to a friend going to Japan.','sub':'FOLLOW @PHIL_MCMAN FOR MORE','dur':1.8}},sys.stdout,indent=1)
+caps[-1]['end']=round(at[-1][0]+1.42,3)   # caption leaves with the word; the Fuji shot holds a beat
+json.dump({'clips':clips,'captions':caps,'audio':[{'src':'clips/spring-voice.wav'}],'captionY':1100,'hookY':720,'endCard':{'text':'Send this to a friend going to Japan.','sub':'FOLLOW @PHIL_MCMAN FOR MORE','dur':2.2}},sys.stdout,indent=1)

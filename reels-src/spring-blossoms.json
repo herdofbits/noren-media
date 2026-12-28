@@ -105,7 +105,7 @@
    "type": "image",
    "src": "clips/sp-fuji.jpg",
    "at": 10.066666666666666,
-   "dur": 1.1,
+   "dur": 1.7666666666666666,
    "zoom": 1.12,
    "zoomTo": 1.12,
    "panFrom": [
@@ -197,7 +197,7 @@
   {
    "text": "actually relax.",
    "start": 10.367,
-   "end": 11.167,
+   "end": 11.487,
    "box": true
   }
  ],
@@ -211,6 +211,6 @@
  "endCard": {
   "text": "Send this to a friend going to Japan.",
   "sub": "FOLLOW @PHIL_MCMAN FOR MORE",
-  "dur": 1.8
+  "dur": 2.2
  }
 }
