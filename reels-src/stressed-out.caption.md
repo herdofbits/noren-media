@@ -14,4 +14,4 @@ Send this to someone who needs it.
 Location: Lake Kawaguchi
 Alt text: Phil talking to camera by a lake with Mt Fuji behind him, saying a night in a ryokan is the reset for anyone stressed out. Cutaways show a ryokan room with a garden view, a private hot spring bath, and an outdoor bath in snowy woods.
 Cover: 0.5 s (hook on screen)
-Audio: Phil's voice, the word ryokan re-recorded Dec 28 and spliced in; add a trending sound low under it in the app.
+Audio: Phil's voice; the ryokan line was re-recorded Dec 28 11:29 (take 2) and matched to the lake audio. Add a trending sound low under it in the app.

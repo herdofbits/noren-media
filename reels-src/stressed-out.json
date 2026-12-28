@@ -5,8 +5,8 @@
    "words": "reels-src/stressed-out.words.json"
   },
   "w": {
-   "src": "clips/fuji-ryokan-word.mp4",
-   "words": "reels-src/stressed-out.newword.json"
+   "src": "clips/take2.mp4",
+   "words": "reels-src/stressed-out.newline.json"
   }
  },
  "cuts": [
@@ -22,8 +22,8 @@
   ],
   [
    "w",
-   0.46,
-   2.53
+   0,
+   1.93
   ],
   [
    "b",
