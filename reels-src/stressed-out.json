@@ -1,0 +1,22 @@
+{
+ "sources": {"b": {"src": "clips/fuji-ryokan.mp4", "words": "reels-src/stressed-out.words.json"}},
+ "cuts": [
+  ["b", 20.55, 21.62],
+  ["b", 21.62, 23.2],
+  ["b", 3.96, 5.58],
+  ["b", 6.85, 8.86],
+  ["b", 14.1, 16.54],
+  ["b", 16.8, 20.42, {"fadeOut": 6}]
+ ],
+ "hook": {"text": "If you're stressed out", "red": ["STRESSED"], "until_cut": 0},
+ "red": [],
+ "fix": {"Ryokan": "ryokan.", "U": "U.S.", ".S.,": "", "unwind,": "unwind,"},
+ "max_words": 4, "captionY": 1450, "hookY": 1310,
+ "endCard": {"text": "Send this to someone who needs it.", "sub": "@PHIL_MCMAN", "dur": 1.5},
+ "snap": false,
+ "broll": [
+  {"src": "clips/ryokan-room.mp4", "start": 0.3, "cut": 2, "offset": 0, "dur": "rest", "boxCaptions": true},
+  {"src": "clips/kinosaki-bath.mp4", "start": 3.0, "cut": 3, "offset": 0, "dur": "rest", "boxCaptions": true},
+  {"src": "clips/woods-onsen.mp4", "start": 1.0, "cut": 5, "offset": 0, "dur": "rest", "boxCaptions": true}
+ ]
+}
