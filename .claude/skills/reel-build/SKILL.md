@@ -43,7 +43,10 @@ python3 ../scripts/build_props.py ../reels-src/<slug>.json > /tmp/<slug>-props.j
 ```
 npx remotion render src/index.ts Reel ../reels/<slug>.mp4 --props=/tmp/<slug>-props.json
 ```
-Cuts are hard (no fades) so the room tone stays continuous; an audio fade at a cut leaves an audible dropout. Then normalize audio: `../scripts/loudnorm.sh ../reels/<slug>.mp4 ../reels/<slug>.ln.mp4 && mv ../reels/<slug>.ln.mp4 ../reels/<slug>.mp4` (Phil's raw takes land around -23 LUFS; target -14).
+Cuts are hard (no fades) so the room tone stays continuous; an audio fade at a cut leaves an audible dropout. Then finish the audio, always, before QA:
+- **Phil's voice in it (talking head or voiceover):** `../scripts/voice.sh ../reels/<slug>.mp4 ../reels/<slug>.v.mp4 && mv ../reels/<slug>.v.mp4 ../reels/<slug>.mp4`. This is his voice chain (version B, picked 2026-11-12: EQ and compression, no pitch change) plus -14 LUFS, and it de-esses bright recordings by itself. Run it once per render, never twice, and don't add EQ or compression earlier in the build.
+- **No voice (native sound, ASMR):** `../scripts/loudnorm.sh` only.
+- `qa.sh` fails a Reel that is more than 1 LUFS off -14.
 About 7 s of render per second of Reel in the cloud workspace. Check a few stills (`ffmpeg -ss <t> -i ... -frames:v 1`) before a full re-render whenever you change layout.
 
 ## 6. QA

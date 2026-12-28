@@ -1,9 +1,9 @@
 """Voice-only Reel: Phil's Dec 28 11:33 recording over his April 2025 blossom photos and Nov 2026 clips.
-Run from studio/: build.py <recording.m4a> <photo dir> > props.json"""
+Raw voice only: finish the render with scripts/voice.sh. Run from studio/: build.py <recording.m4a> <photo dir> > props.json"""
 import sys,json,subprocess,wave,glob,numpy as np
 from PIL import Image
 rec,pd=sys.argv[1:3];SR=48000
-x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",rec,"-map","0:a:0","-af","highpass=f=75,acompressor=threshold=-24dB:ratio=2.5:attack=8:release=120:makeup=1.5","-ac","1","-ar",str(SR),"-f","s16le","-"],capture_output=True,check=True).stdout,np.int16).astype(float)/32768
+x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",rec,"-map","0:a:0","-ac","1","-ar",str(SR),"-f","s16le","-"],capture_output=True,check=True).stdout,np.int16).astype(float)/32768
 # (start, end) in the recording, captions [(text, start)]
 L=[(2.90,4.52,None),(4.76,5.62,[("Get out of the city.",4.86)]),
  (5.88,8.66,[("Everyone's going to",5.92),("Tokyo and Kyoto",6.68),("for the cherry blossoms.",7.44)]),
